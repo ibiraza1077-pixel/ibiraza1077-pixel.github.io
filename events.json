@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:08",
+ "generated": "2026-11-28T22:07",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 343,
-   "fetched": "2026-11-28T14:08"
+   "count": 331,
+   "fetched": "2026-11-28T22:07"
   },
   {
    "key": "lse-su",
@@ -16,7 +16,7 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 1,
-   "fetched": "2026-11-28T14:08"
+   "fetched": "2026-11-28T22:07"
   },
   {
    "key": "kcl",
@@ -24,7 +24,7 @@
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
    "count": 55,
-   "fetched": "2026-11-28T14:08"
+   "fetched": "2026-11-28T22:07"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-11-28T14:08"
+   "fetched": "2026-11-28T22:07"
   }
  ],
  "events": [
@@ -249,115 +249,6 @@
    "auto": true
   },
   {
-   "id": "ucl-su-205540",
-   "cat": "events",
-   "title": "Shoreham (Kent) Field Trip",
-   "org": "Greenough Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T09:00",
-   "end": "2026-11-28T16:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [],
-   "desc": "Run by Greenough Society.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/shoreham-kent-field-trip",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205178",
-   "cat": "events",
-   "title": "Big Help Out: Sorting Coats for Londoners in Need",
-   "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T10:00",
-   "end": "2026-11-28T15:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "volunteer"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Safestore, Raven Road Industrial Estate, South Woodford, London, E18 1HB. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/volunteering/big-help-out-sorting-coats-for-londoners-in-need",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205744",
-   "cat": "careers",
-   "title": "FutureMakers Hackathon | Skillstruct x Engineering Society x Ingenium x TechSoc",
-   "org": "Ingenium Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T10:00",
-   "end": "2026-11-28T17:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "tech"
-   ],
-   "desc": "Run by Ingenium Society. Venue: Room 642, 20 Bedford Way, London WC1H 0AL. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/jobs-skills/futuremakers-hackathon-skillstruct-x-engineering-society-x-ingenium-x-techsoc",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205796",
-   "cat": "events",
-   "title": "🌴 Discovering Chile at Kew Gardens (2026 Edition)",
-   "org": "Chilean Society",
-   "area": "Kew Gardens",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T10:00",
-   "end": "2026-11-28T15:15",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Chilean Society. Venue: Kew Gardens.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/discovering-chile-at-kew-gardens-2026-edition",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "ucl-su-206113",
    "cat": "sport",
    "title": "Kings 3 Ski Competiton",
@@ -378,257 +269,6 @@
    ],
    "desc": "Run by Snowsports Club. Venue: Aldershot Ski Centre.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/kings-3-ski-competiton",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206118",
-   "cat": "sport",
-   "title": "Championship Preston North End v Norwich City @ Phineas Bar",
-   "org": "Students' Union UCL",
-   "area": "Phineas Bar",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T12:30",
-   "end": "2026-11-28T14:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Phineas Bar.",
-   "url": "https://studentsunionucl.org/whats-on/bars/championship-preston-north-end-v-norwich-city-phineas-bar",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205844",
-   "cat": "sport",
-   "title": "Brazilian Jiu-Jitsu Classes Term 1 (Second Half)",
-   "org": "Brazilian Jiu-Jitsu Club",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-11-28T13:00",
-   "end": "2026-11-28T15:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Brazilian Jiu-Jitsu Club. Venue: TeamUCL Gym, 3rd Floor, Bloomsbury Theatre Building, 15 Gordon Street, London WC1H 0AH. Beginner Friendly · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/brazilian-jiu-jitsu-classes-term-1-second-half-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205697",
-   "cat": "events",
-   "title": "Finnish Christmas Fair",
-   "org": "Nordic Society",
-   "area": "Finnish Church in London",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T14:00",
-   "end": "2026-11-28T15:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Nordic Society. Venue: Finnish Church in London. Alcohol Free · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/finnish-christmas-fair",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205935",
-   "cat": "careers",
-   "title": "Students For Liberty London Conference",
-   "org": "Libertarian Society",
-   "area": "347 Taviton street",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "priceText": "Tickets on external site",
-   "start": "2026-11-28T14:00",
-   "end": "2026-11-28T18:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Libertarian Society. Venue: 347 Taviton street. Beginner Friendly · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/students-for-liberty-london-conference",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205604",
-   "cat": "events",
-   "title": "GNCS x Anisoc Cosplay Cafe Collab",
-   "org": "Graphic Novels and Comics Society",
-   "area": "IOE Punnett Hall",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 5.0,
-   "start": "2026-11-28T15:00",
-   "end": "2026-11-28T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Graphic Novels and Comics Society. Venue: IOE Punnett Hall. Beginner Friendly · Alcohol Free.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/gncs-x-anisoc-cosplay-cafe-collab",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206098",
-   "cat": "sport",
-   "title": "Dynamic Vinyasa Yoga Taster",
-   "org": "Yoga and Meditation Club",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2026-11-28T15:00",
-   "end": "2026-11-28T16:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Yoga and Meditation Club. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/dynamic-vinyasa-yoga-taster",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206131",
-   "cat": "events",
-   "title": "GNCS x Anisoc Cosplay Cafe Collab",
-   "org": "Anime Society",
-   "area": "IOE Punnett Hall",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T15:00",
-   "end": "2026-11-28T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Anime Society. Venue: IOE Punnett Hall. Beginner Friendly · Alcohol Free.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/gncs-x-anisoc-cosplay-cafe-collab",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206182",
-   "cat": "sport",
-   "title": "Parkour Indoor Session",
-   "org": "Parkour Club",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T15:00",
-   "end": "2026-11-28T17:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Parkour Club. Venue: Mandela Studio TeamUCL Gym , 3rd Floor, Bloomsbury Theatre Building, 15 Gordon Street, London WC1H 0AH. Beginner Friendly · Alcohol Free. Also on 1 more date in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/parkour-indoor-session-4",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206117",
-   "cat": "sport",
-   "title": "Premier League Ipswich Town v Aston Villa @ Phineas Bar",
-   "org": "Students' Union UCL",
-   "area": "Phineas Bar",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-11-28T17:30",
-   "end": "2026-11-28T19:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Phineas Bar.",
-   "url": "https://studentsunionucl.org/whats-on/bars/premier-league-ipswich-town-v-aston-villa-phineas-bar",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-11-28",
@@ -659,33 +299,6 @@
    ],
    "desc": "Run by Filipino Society. Venue: mulleys. Beginner Friendly.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/filipino-karaoke-night-at-mulleys-bar",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205724",
-   "cat": "events",
-   "title": "MDs Christmas Show 2026 - A Whole New Ward",
-   "org": "MDs Comedy Revue (RUMS)",
-   "area": "Peter Samuel Hall, Royal Free Hospital",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 7.5,
-   "start": "2026-11-28T19:00",
-   "end": "2026-11-28T22:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by MDs Comedy Revue (RUMS). Venue: Peter Samuel Hall, Royal Free Hospital.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/mds-christmas-show-2026-whole-new-ward-1",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-11-28",
@@ -3260,32 +2873,6 @@
    "auto": true
   },
   {
-   "id": "kcl-catholic-mass-at-guys-15",
-   "cat": "events",
-   "title": "Catholic Mass at Guy's",
-   "org": "Dean's Office",
-   "area": "Guy's campus",
-   "ll": [
-    51.5033,
-    -0.0869
-   ],
-   "start": "2026-12-02T13:10",
-   "end": "2026-12-02T14:00",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 1 more date in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/catholic-mass-at-guys-15",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "kcl-college-eucharist-at-the-strand-said-service-1",
    "cat": "events",
    "title": "College Eucharist at the Strand - Said Service",
@@ -3305,6 +2892,32 @@
    ],
    "desc": "A said Communion service in the College Chapel.",
    "url": "https://www.kcl.ac.uk/events/college-eucharist-at-the-strand-said-service-1",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-11-28",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-catholic-mass-at-guys-15",
+   "cat": "events",
+   "title": "Catholic Mass at Guy's",
+   "org": "Dean's Office",
+   "area": "Guy's campus",
+   "ll": [
+    51.5033,
+    -0.0869
+   ],
+   "start": "2026-12-02T13:10",
+   "end": "2026-12-02T14:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 1 more date in the next few weeks.",
+   "url": "https://www.kcl.ac.uk/events/catholic-mass-at-guys-15",
    "source": "King's College London events",
    "sourceKey": "kcl",
    "checked": "2026-11-28",
@@ -4772,32 +4385,6 @@
    "auto": true
   },
   {
-   "id": "kcl-thursday-threads-at-denmark-hill-2",
-   "cat": "events",
-   "title": "Thursday Threads at Denmark Hill",
-   "org": "Dean's Office",
-   "area": "Denmark Hill campus",
-   "ll": [
-    51.4686,
-    -0.0937
-   ],
-   "start": "2026-12-03T12:00",
-   "end": "2026-12-03T14:00",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "A weekly crafting event to work on a simple project, and unwind! Also on 1 more date in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/thursday-threads-at-denmark-hill-2",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-11-28",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "kcl-barista-session-at-guys-14",
    "cat": "events",
    "title": "Barista Session at Guy's",
@@ -4818,6 +4405,32 @@
    ],
    "desc": "An opportunity to learn the secrets of the Chaplaincy coffee machine! Also on 1 more date in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/barista-session-at-guys-14",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-11-28",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-thursday-threads-at-denmark-hill-2",
+   "cat": "events",
+   "title": "Thursday Threads at Denmark Hill",
+   "org": "Dean's Office",
+   "area": "Denmark Hill campus",
+   "ll": [
+    51.4686,
+    -0.0937
+   ],
+   "start": "2026-12-03T12:00",
+   "end": "2026-12-03T14:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "A weekly crafting event to work on a simple project, and unwind! Also on 1 more date in the next few weeks.",
+   "url": "https://www.kcl.ac.uk/events/thursday-threads-at-denmark-hill-2",
    "source": "King's College London events",
    "sourceKey": "kcl",
    "checked": "2026-11-28",
@@ -6414,6 +6027,33 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206275",
+   "cat": "events",
+   "title": "Mahjong Regular Social (4 Dec)🀄",
+   "org": "Mahjong Society",
+   "area": "Chadwick Building G08",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-04T18:15",
+   "end": "2026-12-04T20:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Run by Mahjong Society. Venue: Chadwick Building G08. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/mahjong-regular-social-4-dec",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-11-28",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-204532",
    "cat": "sport",
    "title": "Project Active Postgraduate Run",
@@ -7014,6 +6654,35 @@
    ],
    "desc": "Run by Football Club (Women's). Venue: Talacre Community Sports Centre. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/uclwfc-5km-fundraiser-run",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-11-28",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206184",
+   "cat": "sport",
+   "title": "Parkour Indoor Session",
+   "org": "Parkour Club",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-05T15:00",
+   "end": "2026-12-05T17:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Parkour Club. Venue: Mandela Studio TeamUCL Gym , 3rd Floor, Bloomsbury Theatre Building, 15 Gordon Street, London WC1H 0AH. Beginner Friendly · Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/parkour-indoor-session-5",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-11-28",
