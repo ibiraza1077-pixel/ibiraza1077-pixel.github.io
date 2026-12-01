@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T05:46",
+ "generated": "2026-12-01T23:46",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 340,
-   "fetched": "2026-12-01T05:46"
+   "count": 325,
+   "fetched": "2026-12-01T23:46"
   },
   {
    "key": "lse-su",
@@ -16,15 +16,15 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 2,
-   "fetched": "2026-12-01T05:46"
+   "fetched": "2026-12-01T23:46"
   },
   {
    "key": "kcl",
    "name": "King's College London events",
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
-   "count": 55,
-   "fetched": "2026-12-01T05:46"
+   "count": 54,
+   "fetched": "2026-12-01T23:46"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-01T05:46"
+   "fetched": "2026-12-01T23:46"
   }
  ],
  "events": [
@@ -139,1039 +139,6 @@
    "auto": true
   },
   {
-   "id": "kcl-morning-prayer-at-waterloo-10",
-   "cat": "events",
-   "title": "Morning Prayer at Waterloo",
-   "org": "Dean's Office",
-   "area": "Waterloo campus",
-   "ll": [
-    51.5053,
-    -0.1134
-   ],
-   "start": "2026-12-01T09:30",
-   "end": "2026-12-01T09:50",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "A simple morning prayer in the Christian tradition to start your day. Also on 2 more dates in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/morning-prayer-at-waterloo-10",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "kcl-morning-prayer-at-denmark-hill-14",
-   "cat": "events",
-   "title": "Morning Prayer at Denmark Hill",
-   "org": "Dean's Office",
-   "area": "Denmark Hill campus",
-   "ll": [
-    51.4686,
-    -0.0937
-   ],
-   "start": "2026-12-01T09:30",
-   "end": "2026-12-01T09:50",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "A Morning Prayer service every Tuesday morning in term time. Also on 2 more dates in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/morning-prayer-at-denmark-hill-14",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205138",
-   "cat": "events",
-   "title": "Meet the SU: UCL 200",
-   "org": "Students' Union UCL",
-   "area": "L49 Student Hub",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T11:00",
-   "end": "2026-12-01T14:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: L49 Student Hub. Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/meet-su-ucl-200",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205187",
-   "cat": "events",
-   "title": "The Hanger Pop-up",
-   "org": "Students' Union UCL",
-   "area": "South Cloisters, Wilkins Building",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T11:00",
-   "end": "2026-12-01T16:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [],
-   "desc": "Run by Students' Union UCL. Venue: South Cloisters, Wilkins Building. Also on 2 more dates in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/hanger-pop-up-5",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "kcl-international-lunch-at-waterloo-15",
-   "cat": "events",
-   "title": "International Lunch at Waterloo",
-   "org": "Dean's Office",
-   "area": "Waterloo campus",
-   "ll": [
-    51.5053,
-    -0.1134
-   ],
-   "start": "2026-12-01T12:00",
-   "end": "2026-12-01T13:30",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community",
-    "food"
-   ],
-   "desc": "Meet other members of the King's community and enjoy a (free!) lunch. Also on 1 more date in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/international-lunch-at-waterloo-15",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-203374",
-   "cat": "sport",
-   "title": "Project Active Breathe & Balance",
-   "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 1.75,
-   "start": "2026-12-01T12:30",
-   "end": "2026-12-01T13:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room, Level 1, Bloomsbury Theatre Building. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-breathe-balance-2",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205669",
-   "cat": "events",
-   "title": "artsUnlocked: Creative Café",
-   "org": "Students' Union UCL",
-   "area": "Room 206, Lewis' Building",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2026-12-01T12:30",
-   "end": "2026-12-01T14:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Room 206, Lewis' Building. Beginner Friendly · Alcohol Free · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-creative-cafe",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-203379",
-   "cat": "sport",
-   "title": "Project Active Barre",
-   "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2026-12-01T13:00",
-   "end": "2026-12-01T14:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room, Level 1, Bloomsbury Theatre Building. Beginner Friendly. Also on 1 more date in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-barre-179",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205844",
-   "cat": "sport",
-   "title": "Brazilian Jiu-Jitsu Classes Term 1 (Second Half)",
-   "org": "Brazilian Jiu-Jitsu Club",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-12-01T13:00",
-   "end": "2026-12-01T15:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Brazilian Jiu-Jitsu Club. Venue: TeamUCL Gym, 3rd Floor, Bloomsbury Theatre Building, 15 Gordon Street, London WC1H 0AH. Beginner Friendly · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/brazilian-jiu-jitsu-classes-term-1-second-half-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "kcl-deans-office-book-club-at-waterloo-14",
-   "cat": "events",
-   "title": "Dean's Office Book Club at Waterloo",
-   "org": "Dean's Office",
-   "area": "Waterloo campus",
-   "ll": [
-    51.5053,
-    -0.1134
-   ],
-   "start": "2026-12-01T13:00",
-   "end": "2026-12-01T14:00",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Read & discuss 'The Left Hand of Darkness' by Ursula K. Le Guin.",
-   "url": "https://www.kcl.ac.uk/events/deans-office-book-club-at-waterloo-14",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206016",
-   "cat": "events",
-   "title": "Curious: Is The Trinity Illogical?",
-   "org": "Christian Union Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T14:00",
-   "end": "2026-12-01T15:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [],
-   "desc": "Run by Christian Union Society.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/curious-is-trinity-illogical",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206225",
-   "cat": "events",
-   "title": "Portrait and Studio Lighting Practice - LinkedIn Headshots with UCL School of Management",
-   "org": "Photography Society",
-   "area": "UCL Film Society Studio",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T15:00",
-   "end": "2026-12-01T17:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Photography Society. Venue: UCL Film Society Studio.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/portrait-and-studio-lighting-practice-linkedin-headshots-with-ucl-school",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205821",
-   "cat": "sport",
-   "title": "TeamUCL Social Secs Forum",
-   "org": "Students' Union UCL",
-   "area": "Phineas Bar",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T16:30",
-   "end": "2026-12-01T17:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Phineas Bar.",
-   "url": "https://studentsunionucl.org/whats-on/sport/teamucl-social-secs-forum",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205797",
-   "cat": "sport",
-   "title": "Muay Thai Women Only Training - Session 1 (5pm - 6pm)",
-   "org": "Muay Thai Club",
-   "area": "Multipurpose Room, TeamUCL Gym",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-12-01T17:00",
-   "end": "2026-12-01T18:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Muay Thai Club. Venue: Multipurpose Room, TeamUCL Gym. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/muay-thai-women-only-training-session-1-5pm-6pm-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206295",
-   "cat": "events",
-   "title": "Pub Social",
-   "org": "Cats Society",
-   "area": "TCR Bar on Tottenham Court Road",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T17:00",
-   "end": "2026-12-01T18:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Cats Society. Venue: TCR Bar on Tottenham Court Road.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/pub-social-11",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-203238",
-   "cat": "events",
-   "title": "artsUnlocked Acting",
-   "org": "Students' Union UCL",
-   "area": "Bloomsbury Theatre Rehearsal Room",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2026-12-01T17:30",
-   "end": "2026-12-01T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Bloomsbury Theatre Rehearsal Room. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-acting",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-204245",
-   "cat": "sport",
-   "title": "Project Active SOM Run",
-   "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: One Canada Square, South Colonnade entrance. Beginner Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-som-run-8",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205473",
-   "cat": "events",
-   "title": "Swiftie Seminar",
-   "org": "Taylor Swift Society",
-   "area": "G27 John Adams Hall",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "research"
-   ],
-   "desc": "Run by Taylor Swift Society. Venue: G27 John Adams Hall. Beginner Friendly · Alcohol Free. Also on 2 more dates in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/swiftie-seminar-10",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205681",
-   "cat": "events",
-   "title": "Level 1 Japanese Class",
-   "org": "Japan Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Japan Society.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/level-1-japanese-class",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205798",
-   "cat": "sport",
-   "title": "Muay Thai Women Only Training - Session 2 (6pm - 7pm)",
-   "org": "Muay Thai Club",
-   "area": "Multipurpose Room, TeamUCL Gym",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Muay Thai Club. Venue: Multipurpose Room, TeamUCL Gym. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/muay-thai-women-only-training-session-2-6pm-7pm-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205885",
-   "cat": "sport",
-   "title": "Jewellery Making",
-   "org": "Yoga and Meditation Club",
-   "area": "Cruciform Foyer 102 Seminar Room 2",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 5.0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "research"
-   ],
-   "desc": "Run by Yoga and Meditation Club. Venue: Cruciform Foyer 102 Seminar Room 2. Beginner Friendly · Alcohol Free.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/jewellery-making",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206175",
-   "cat": "careers",
-   "title": "Careers in Engineering with Hatch",
-   "org": "Engineering Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T20:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "tech"
-   ],
-   "desc": "Run by Engineering Society.",
-   "url": "https://studentsunionucl.org/whats-on/jobs-skills/careers-in-engineering-with-hatch",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206200",
-   "cat": "events",
-   "title": "BBI Climate Discussion",
-   "org": "Bentham Brooks Institute Society",
-   "area": "26 Gordon Square, Room B32",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Bentham Brooks Institute Society. Venue: 26 Gordon Square, Room B32. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/bbi-climate-discussion",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206215",
-   "cat": "careers",
-   "title": "Fireside Chat with Alberto Zandi Mas",
-   "org": "Business Society",
-   "area": "26 Bedford Way, G03",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [],
-   "desc": "Run by Business Society. Venue: 26 Bedford Way, G03.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/fireside-chat-with-alberto-zandi-mas",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206274",
-   "cat": "careers",
-   "title": "Beyond Conventional Banking : Islamic Finance and the Future of Global Markets",
-   "org": "Africa & West Asia Futures Society",
-   "area": "John Adams Hall Room G25",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "finance"
-   ],
-   "desc": "Run by Africa & West Asia Futures Society. Venue: John Adams Hall Room G25. Alcohol Free · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/beyond-conventional-banking-islamic-finance-and-future-of-global-markets",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "kcl-school-of-the-sacraments-at-guys-7",
-   "cat": "events",
-   "title": "School of the Sacraments at Guy's",
-   "org": "Dean's Office",
-   "area": "Guy's campus",
-   "ll": [
-    51.5033,
-    -0.0869
-   ],
-   "start": "2026-12-01T18:00",
-   "end": "2026-12-01T19:30",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "A group for students interested in the liturgy and sacraments of the Catholic Church. Also on 1 more date in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/school-of-the-sacraments-at-guys-7",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206099",
-   "cat": "events",
-   "title": "Girls Night",
-   "org": "Somali Society",
-   "area": "20 Bedford Way W3.01, IOE - Bedford Way",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 5.0,
-   "start": "2026-12-01T18:15",
-   "end": "2026-12-01T21:15",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Somali Society. Venue: 20 Bedford Way W3.01, IOE - Bedford Way.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/girls-night",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206322",
-   "cat": "events",
-   "title": "Public Speaking Society - How to Convert Your Ideas into a Speech",
-   "org": "Public Speaking Society",
-   "area": "Chadwick G07",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:15",
-   "end": "2026-12-01T19:45",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Public Speaking Society. Venue: Chadwick G07. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/public-speaking-society-how-to-convert-your-ideas-into-speech",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "lse-public-who-builds-world-order-when-the-hegemon-wont",
-   "cat": "events",
-   "title": "Who builds world order when the hegemon won't?",
-   "org": "LSE public events",
-   "area": "MAR 1.04, Marshall Building",
-   "ll": [
-    51.5144,
-    -0.1165
-   ],
-   "start": "2026-12-01T18:15",
-   "end": "2026-12-01T19:30",
-   "tags": [
-    "culture",
-    "research"
-   ],
-   "desc": "LSE public event, open to everyone. In-person public event (MAR 1.04, Marshall Building).",
-   "url": "https://www.lse.ac.uk/international-relations/events/2026/who-builds-world-order-when-the-hegemon-wont",
-   "source": "LSE public events",
-   "sourceKey": "lse-public",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206263",
-   "cat": "events",
-   "title": "UCL x LSE x KCL Psychology Pub Social",
-   "org": "Psychology and Language Sciences Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T18:30",
-   "end": "2026-12-01T22:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "music",
-    "nightlife"
-   ],
-   "desc": "Run by Psychology and Language Sciences Society. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/bars/ucl-x-lse-x-kcl-psychology-pub-social",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "lse-public-british-progress",
-   "cat": "events",
-   "title": "British progress and the centre-right",
-   "org": "LSE public events",
-   "area": "Sheikh Zayed Theatre, Cheng Kin Ku Building",
-   "ll": [
-    51.5144,
-    -0.1165
-   ],
-   "start": "2026-12-01T18:30",
-   "end": "2026-12-01T20:00",
-   "tags": [
-    "culture",
-    "research"
-   ],
-   "desc": "LSE public event, open to everyone. In-person and online public event (Sheikh Zayed Theatre, Cheng Kin Ku Building).",
-   "url": "https://www.lse.ac.uk/events/british-progress",
-   "source": "LSE public events",
-   "sourceKey": "lse-public",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "lse-public-what-makes-cities-sustainable",
-   "cat": "events",
-   "title": "What makes cities sustainable? Soft infrastructures for sustainable urban societies",
-   "org": "LSE public events",
-   "area": "LSE campus, venue tbc to ticketholders",
-   "ll": [
-    51.5144,
-    -0.1165
-   ],
-   "start": "2026-12-01T18:30",
-   "end": "2026-12-01T20:00",
-   "tags": [
-    "culture",
-    "research"
-   ],
-   "desc": "LSE public event, open to everyone. In-person public event (LSE campus, venue tbc to ticketholders).",
-   "url": "https://www.lse.ac.uk/geography-and-environment/events/2026/what-makes-cities-sustainable",
-   "source": "LSE public events",
-   "sourceKey": "lse-public",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205682",
-   "cat": "events",
-   "title": "Level 2 Japanese Class",
-   "org": "Japan Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T20:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Japan Society.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/level-2-japanese-class",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205981",
-   "cat": "careers",
-   "title": "UCL MedTech & LSS x Accenture - Life Sciences Consulting: Insights & Careers",
-   "org": "MedTech Society",
-   "area": "IOE 20 Bedford Way – 102 Punnett Hall",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T21:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "finance"
-   ],
-   "desc": "Run by MedTech Society. Venue: IOE 20 Bedford Way – 102 Punnett Hall. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/ucl-medtech-lss-x-accenture-life-sciences-consulting-insights-careers",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206005",
-   "cat": "careers",
-   "title": "UCL MedTech & LSS x Accenture - Life Sciences Consulting: Insights & Careers",
-   "org": "Life Science Society",
-   "area": "IOE 20 Bedford Way – 102 Punnett Hall",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T21:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "finance"
-   ],
-   "desc": "Run by Life Science Society. Venue: IOE 20 Bedford Way – 102 Punnett Hall. Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/ucl-medtech-lss-x-accenture-life-sciences-consulting-insights-careers-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206086",
-   "cat": "events",
-   "title": "Christmas/Festive cake decorating + Xmas Movie night!",
-   "org": "Baking Society",
-   "area": "Medawar Building G02 Watson LT",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T20:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "food"
-   ],
-   "desc": "Run by Baking Society. Venue: Medawar Building G02 Watson LT. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/christmas-festive-cake-decorating-xmas-movie-night",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206265",
-   "cat": "events",
-   "title": "Pub Social with SolidariTee UCL",
-   "org": "Street Aid Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T21:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "music",
-    "nightlife",
-    "tech"
-   ],
-   "desc": "Run by Street Aid Society. Venue: The Rocket Pub, 120 Euston Rd., London NW1 2AL.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/pub-social-with-solidaritee-ucl",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206281",
-   "cat": "events",
-   "title": "Crossbody Salsa Improvers",
-   "org": "Salsa Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T20:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Salsa Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/crossbody-salsa-improvers-36",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "ucl-su-206079",
    "cat": "events",
    "title": "Cheermas",
@@ -1193,88 +160,6 @@
    ],
    "desc": "Run by Cheerleading Club. Venue: Pedro’s Wine Bar, 128 Druid Street, London SE1 2HH.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/cheermas-1",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205426",
-   "cat": "sport",
-   "title": "Dance Society: Absolute beginners classes Series 2 - Commercial",
-   "org": "Dance Society",
-   "area": "Chadwick G07",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T20:00",
-   "end": "2026-12-01T21:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Dance Society. Venue: Chadwick G07. Beginner Friendly · Under 18 Friendly. Also on 2 more dates in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/give-it-go/dance-society-absolute-beginners-classes-series-2-commercial-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206122",
-   "cat": "sport",
-   "title": "Premier League Coventry City v Ipswich Town @ Phineas Bar",
-   "org": "Students' Union UCL",
-   "area": "Phineas Bar",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T20:00",
-   "end": "2026-12-01T22:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Phineas Bar.",
-   "url": "https://studentsunionucl.org/whats-on/bars/premier-league-coventry-city-v-ipswich-town-phineas-bar",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206282",
-   "cat": "events",
-   "title": "Crossbody Salsa Intermediates",
-   "org": "Salsa Society",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-01T20:00",
-   "end": "2026-12-01T21:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "culture"
-   ],
-   "desc": "Run by Salsa Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/crossbody-salsa-intermediates-28",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -1445,6 +330,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206132",
+   "cat": "sport",
+   "title": "School of Pharmacy Society: Women’s Only Yoga Club",
+   "org": "School of Pharmacy Society",
+   "area": "Chadwick Building 102A/B",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 4.0,
+   "start": "2026-12-02T13:00",
+   "end": "2026-12-02T15:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by School of Pharmacy Society. Venue: Chadwick Building 102A/B. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/school-of-pharmacy-society-womens-only-yoga-club",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206164",
    "cat": "events",
    "title": "Lunchtime Talk with Dr Rafael Schacter",
@@ -1529,32 +442,6 @@
    "auto": true
   },
   {
-   "id": "kcl-college-eucharist-at-the-strand-said-service-1",
-   "cat": "events",
-   "title": "College Eucharist at the Strand - Said Service",
-   "org": "Dean's Office",
-   "area": "Strand campus",
-   "ll": [
-    51.5115,
-    -0.116
-   ],
-   "start": "2026-12-02T13:10",
-   "end": "2026-12-02T13:40",
-   "unis": [
-    "kcl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "A said Communion service in the College Chapel.",
-   "url": "https://www.kcl.ac.uk/events/college-eucharist-at-the-strand-said-service-1",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "kcl-catholic-mass-at-guys-15",
    "cat": "events",
    "title": "Catholic Mass at Guy's",
@@ -1574,6 +461,32 @@
    ],
    "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 1 more date in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/catholic-mass-at-guys-15",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-college-eucharist-at-the-strand-said-service-1",
+   "cat": "events",
+   "title": "College Eucharist at the Strand - Said Service",
+   "org": "Dean's Office",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2026-12-02T13:10",
+   "end": "2026-12-02T13:40",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "A said Communion service in the College Chapel.",
+   "url": "https://www.kcl.ac.uk/events/college-eucharist-at-the-strand-said-service-1",
    "source": "King's College London events",
    "sourceKey": "kcl",
    "checked": "2026-12-01",
@@ -1879,35 +792,6 @@
    "url": "https://www.kcl.ac.uk/events/journey-through-the-gospel-of-john-at-the-strand",
    "source": "King's College London events",
    "sourceKey": "kcl",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205440",
-   "cat": "sport",
-   "title": "Project Active Bloomsbury Run",
-   "org": "Students' Union UCL",
-   "area": "1st Floor Bloomsbury Theatre",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-02T15:00",
-   "end": "2026-12-02T16:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: 1st Floor Bloomsbury Theatre. Beginner Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-bloomsbury-run-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
    "checked": "2026-12-01",
    "status": "verified",
    "auto": true
@@ -2545,34 +1429,6 @@
    "auto": true
   },
   {
-   "id": "ucl-su-206180",
-   "cat": "events",
-   "title": "Introvert's Sticker Making collab with UCL Art society",
-   "org": "Introverts Society",
-   "area": "Lewis 206",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-02T18:00",
-   "end": "2026-12-02T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Introverts Society. Venue: Lewis 206. Alcohol Free · Under 18 Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/introverts-sticker-making-collab-with-ucl-art-society",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "ucl-su-206268",
    "cat": "events",
    "title": "STICKER MAKING! With introverts society",
@@ -2708,6 +1564,30 @@
    "auto": true
   },
   {
+   "id": "lse-public-womens-suffrage-the-womens-library-and-me-1",
+   "cat": "events",
+   "title": "Women's suffrage, the Women's Library and me",
+   "org": "LSE public events",
+   "area": "LSE campus, venue tbc to ticketholders",
+   "ll": [
+    51.5144,
+    -0.1165
+   ],
+   "start": "2026-12-02T18:00",
+   "end": "2026-12-02T20:00",
+   "tags": [
+    "culture",
+    "research"
+   ],
+   "desc": "LSE public event, open to everyone. In-person public event (LSE campus, venue tbc to ticketholders).",
+   "url": "https://www.lse.ac.uk/library/whats-on/events/womens-suffrage-the-womens-library-and-me-1",
+   "source": "LSE public events",
+   "sourceKey": "lse-public",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "lse-public-of-trojans-and-turks-the-politics-of-retelling-a-myth",
    "cat": "events",
    "title": "Of Trojans and Turks: the politics of retelling a myth",
@@ -2726,30 +1606,6 @@
    ],
    "desc": "LSE public event, open to everyone. In-person public event (MAR.2.08, Marshall Building).",
    "url": "https://www.lse.ac.uk/contemporary-turkish-studies/upcoming-events/of-trojans-and-turks-the-politics-of-retelling-a-myth",
-   "source": "LSE public events",
-   "sourceKey": "lse-public",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "lse-public-womens-suffrage-the-womens-library-and-me-1",
-   "cat": "events",
-   "title": "Women's suffrage, the Women's Library and me",
-   "org": "LSE public events",
-   "area": "LSE campus, venue tbc to ticketholders",
-   "ll": [
-    51.5144,
-    -0.1165
-   ],
-   "start": "2026-12-02T18:00",
-   "end": "2026-12-02T20:00",
-   "tags": [
-    "culture",
-    "research"
-   ],
-   "desc": "LSE public event, open to everyone. In-person public event (LSE campus, venue tbc to ticketholders).",
-   "url": "https://www.lse.ac.uk/library/whats-on/events/womens-suffrage-the-womens-library-and-me-1",
    "source": "LSE public events",
    "sourceKey": "lse-public",
    "checked": "2026-12-01",
@@ -3278,7 +2134,7 @@
    "tags": [
     "community"
    ],
-   "desc": "A weekly crafting event to work on a simple project, and unwind! Also on 1 more date in the next few weeks.",
+   "desc": "A weekly crafting event to work on a simple project, and unwind!",
    "url": "https://www.kcl.ac.uk/events/thursday-threads-at-denmark-hill-2",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -3338,28 +2194,29 @@
    "auto": true
   },
   {
-   "id": "kcl-international-lunch-at-guys-14",
+   "id": "ucl-su-206347",
    "cat": "events",
-   "title": "International Lunch at Guy's",
-   "org": "Dean's Office",
-   "area": "Guy's campus",
+   "title": "On Campus Mass",
+   "org": "Catholic Society",
+   "area": "103 Gordon Square",
    "ll": [
-    51.5033,
-    -0.0869
+    51.5246,
+    -0.134
    ],
+   "price": 0,
    "start": "2026-12-03T12:30",
    "end": "2026-12-03T14:00",
    "unis": [
-    "kcl"
+    "ucl"
    ],
    "tags": [
     "community",
-    "food"
+    "culture"
    ],
-   "desc": "Meet up in the Chaplaincy & enjoy a (free!) light lunch on Thursdays during term time. Also on 1 more date in the next few weeks.",
-   "url": "https://www.kcl.ac.uk/events/international-lunch-at-guys-14",
-   "source": "King's College London events",
-   "sourceKey": "kcl",
+   "desc": "Run by Catholic Society. Venue: 103 Gordon Square. Beginner Friendly · Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/on-campus-mass",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
    "checked": "2026-12-01",
    "status": "verified",
    "auto": true
@@ -3382,8 +2239,35 @@
    "tags": [
     "community"
    ],
-   "desc": "A Catholic priest is available to hear Confessions before the celebration of Holy Mass. Also on 1 more date in the next few weeks.",
+   "desc": "A Catholic priest is available to hear Confessions before the celebration of Holy Mass. Also on 2 more dates in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/sacrament-of-confession-at-the-strand-13",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-international-lunch-at-guys-14",
+   "cat": "events",
+   "title": "International Lunch at Guy's",
+   "org": "Dean's Office",
+   "area": "Guy's campus",
+   "ll": [
+    51.5033,
+    -0.0869
+   ],
+   "start": "2026-12-03T12:30",
+   "end": "2026-12-03T14:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "food"
+   ],
+   "desc": "Meet up in the Chaplaincy & enjoy a (free!) light lunch on Thursdays during term time. Also on 1 more date in the next few weeks.",
+   "url": "https://www.kcl.ac.uk/events/international-lunch-at-guys-14",
    "source": "King's College London events",
    "sourceKey": "kcl",
    "checked": "2026-12-01",
@@ -3705,6 +2589,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-203423",
+   "cat": "sport",
+   "title": "Project Active Barre",
+   "org": "Students' Union UCL",
+   "area": "Dance Studio, Lewis' Building",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2026-12-03T16:00",
+   "end": "2026-12-03T17:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Dance Studio, Lewis' Building. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-barre-183",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "kcl-orthodox-vespers-at-the-strand-17",
    "cat": "events",
    "title": "Orthodox Vespers at the Strand",
@@ -3751,34 +2663,6 @@
    ],
    "desc": "Run by Dutch and Flemish Society. Venue: South Quad Teaching Block G01. Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/dutch-a1-language-class-1",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205824",
-   "cat": "events",
-   "title": "🕯️Festive Candle Making Workshop - Commuters❄️",
-   "org": "Students' Union UCL",
-   "area": "Phineas Bar",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-12-03T17:00",
-   "end": "2026-12-03T18:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Phineas Bar. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/festive-candle-making-workshop-commuters",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -4199,7 +3083,7 @@
    "cat": "sport",
    "title": "Gingerbread Decorating & Hot Chocolate!",
    "org": "Yoga and Meditation Club",
-   "area": "South Quad Teaching Block 101",
+   "area": "Bloomsbury Theatre Room 211A",
    "ll": [
     51.5246,
     -0.134
@@ -4211,9 +3095,10 @@
     "ucl"
    ],
    "tags": [
-    "community"
+    "community",
+    "culture"
    ],
-   "desc": "Run by Yoga and Meditation Club. Venue: South Quad Teaching Block 101. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
+   "desc": "Run by Yoga and Meditation Club. Venue: Bloomsbury Theatre Room 211A. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/gingerbread-decorating-hot-chocolate",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -4720,6 +3605,33 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206329",
+   "cat": "events",
+   "title": "Disabled Students' Coffee Morning",
+   "org": "Disabled Students' Network",
+   "area": "IOE Bedford Way 20, Room 777",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-04T09:30",
+   "end": "2026-12-04T10:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "food"
+   ],
+   "desc": "Run by Disabled Students' Network. Venue: IOE Bedford Way 20, Room 777.",
+   "url": "https://studentsunionucl.org/whats-on/representation/disabled-students-coffee-morning",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "lse-su-552894",
    "cat": "events",
    "title": "LSE AU Carol 2026",
@@ -4739,6 +3651,31 @@
    "url": "https://www.lsesu.com/events/6025/552894/",
    "source": "LSE Students' Union",
    "sourceKey": "lse-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-205188",
+   "cat": "events",
+   "title": "The Hanger Pop-up",
+   "org": "Students' Union UCL",
+   "area": "South Cloisters, Wilkins Building",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-04T11:00",
+   "end": "2026-12-04T16:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [],
+   "desc": "Run by Students' Union UCL. Venue: South Cloisters, Wilkins Building. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/hanger-pop-up-6",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
    "checked": "2026-12-01",
    "status": "verified",
    "auto": true
@@ -5108,7 +4045,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 4.0,
    "start": "2026-12-04T18:00",
    "end": "2026-12-04T20:00",
    "unis": [
@@ -5414,7 +4351,7 @@
     51.5246,
     -0.134
    ],
-   "price": 15.0,
+   "price": 6.0,
    "start": "2026-12-04T19:30",
    "end": "2026-12-04T21:30",
    "unis": [
@@ -5443,9 +4380,9 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 15.0,
    "start": "2026-12-04T19:30",
-   "end": "2026-12-04T20:30",
+   "end": "2026-12-04T21:30",
    "unis": [
     "ucl"
    ],
@@ -5911,7 +4848,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 9.0,
    "start": "2026-12-05T18:00",
    "end": "2026-12-05T19:30",
    "unis": [
@@ -6078,7 +5015,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 10.0,
    "start": "2026-12-06T09:00",
    "end": "2026-12-06T10:30",
    "unis": [
@@ -6119,34 +5056,6 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly.",
    "url": "https://studentsunionucl.org/whats-on/sport/project-active-vinyasa-yoga-32",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-01",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-204178",
-   "cat": "sport",
-   "title": "Project Active Mat Pilates (UCL East)",
-   "org": "Students' Union UCL",
-   "area": "UCL East",
-   "ll": [
-    51.5378,
-    -0.0107
-   ],
-   "price": 3.5,
-   "start": "2026-12-06T11:00",
-   "end": "2026-12-06T12:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Room 106, One Pool Street , 1 Pool Street, London, E20 2AF. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-mat-pilates-ucl-east-4",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -6509,6 +5418,34 @@
    "yrs": [
     4
    ],
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206336",
+   "cat": "events",
+   "title": "Discover London - Trip to the Regent Street Christmas Lights",
+   "org": "Students' Union UCL",
+   "area": "Print Room Café",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-07T16:00",
+   "end": "2026-12-07T18:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Print Room Café. Beginner Friendly · Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/discover-london-trip-to-regent-street-christmas-lights",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -6895,6 +5832,62 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206328",
+   "cat": "careers",
+   "title": "Maven Women in Tech: Spring Week Application Workshop & Networking",
+   "org": "Technology Society",
+   "area": "(1-19) Torrington Place Room B08",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-07T18:00",
+   "end": "2026-12-07T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "tech"
+   ],
+   "desc": "Run by Technology Society. Venue: (1-19) Torrington Place Room B08. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/jobs-skills/maven-women-in-tech-spring-week-application-workshop-networking",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206342",
+   "cat": "events",
+   "title": "UCL East Kazoo Choir Session – Christmas Carols",
+   "org": "Students' Union UCL",
+   "area": "UCL East",
+   "ll": [
+    51.5378,
+    -0.0107
+   ],
+   "price": 0,
+   "start": "2026-12-07T18:00",
+   "end": "2026-12-07T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "music"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Marshgate 613. Beginner Friendly · Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/ucl-east-kazoo-choir-session-christmas-carols",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-205552",
    "cat": "events",
    "title": "Swinging Sixties: Youth in Rebellion Film Screening - Week 3",
@@ -7119,6 +6112,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206335",
+   "cat": "events",
+   "title": "UCL A Cappella Winter Concert",
+   "org": "A Cappella Society",
+   "area": "IOE Nunn Hall",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-07T20:00",
+   "end": "2026-12-07T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "music"
+   ],
+   "desc": "Run by A Cappella Society. Venue: IOE Nunn Hall. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/ucl-cappella-winter-concert",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-205742",
    "cat": "sport",
    "title": "Muay Thai Padwork Session (Monday)",
@@ -7204,6 +6226,58 @@
    "auto": true
   },
   {
+   "id": "kcl-morning-prayer-at-denmark-hill-15",
+   "cat": "events",
+   "title": "Morning Prayer at Denmark Hill",
+   "org": "Dean's Office",
+   "area": "Denmark Hill campus",
+   "ll": [
+    51.4686,
+    -0.0937
+   ],
+   "start": "2026-12-08T09:30",
+   "end": "2026-12-08T09:50",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "A Morning Prayer service every Tuesday morning in term time. Also on 1 more date in the next few weeks.",
+   "url": "https://www.kcl.ac.uk/events/morning-prayer-at-denmark-hill-15",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-morning-prayer-at-waterloo-11",
+   "cat": "events",
+   "title": "Morning Prayer at Waterloo",
+   "org": "Dean's Office",
+   "area": "Waterloo campus",
+   "ll": [
+    51.5053,
+    -0.1134
+   ],
+   "start": "2026-12-08T09:30",
+   "end": "2026-12-08T09:50",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "A simple morning prayer in the Christian tradition to start your day. Also on 1 more date in the next few weeks.",
+   "url": "https://www.kcl.ac.uk/events/morning-prayer-at-waterloo-11",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-205140",
    "cat": "events",
    "title": "Meet the SU: Holiday Cookie Decorating",
@@ -7254,6 +6328,33 @@
    "url": "https://studentsunionucl.org/whats-on/sport/ucl200-active-cycling-challenge",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-international-lunch-at-waterloo-16",
+   "cat": "events",
+   "title": "International Lunch at Waterloo",
+   "org": "Dean's Office",
+   "area": "Waterloo campus",
+   "ll": [
+    51.5053,
+    -0.1134
+   ],
+   "start": "2026-12-08T12:00",
+   "end": "2026-12-08T13:30",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "food"
+   ],
+   "desc": "Meet other members of the King's community and enjoy a (free!) lunch.",
+   "url": "https://www.kcl.ac.uk/events/international-lunch-at-waterloo-16",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
    "checked": "2026-12-01",
    "status": "verified",
    "auto": true
@@ -7636,6 +6737,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-205474",
+   "cat": "events",
+   "title": "Swiftie Seminar",
+   "org": "Taylor Swift Society",
+   "area": "G27 John Adams Hall",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-08T18:00",
+   "end": "2026-12-08T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "research"
+   ],
+   "desc": "Run by Taylor Swift Society. Venue: G27 John Adams Hall. Beginner Friendly · Alcohol Free · Under 18 Friendly. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/swiftie-seminar-11",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206189",
    "cat": "sport",
    "title": "Christmas Ornament Painting",
@@ -7686,6 +6815,32 @@
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/public-speaking-society-guest-workshop-with-priscilla-leigh",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-school-of-the-sacraments-at-guys-8",
+   "cat": "events",
+   "title": "School of the Sacraments at Guy's",
+   "org": "Dean's Office",
+   "area": "Guy's campus",
+   "ll": [
+    51.5033,
+    -0.0869
+   ],
+   "start": "2026-12-08T18:00",
+   "end": "2026-12-08T19:30",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "A group for students interested in the liturgy and sacraments of the Catholic Church.",
+   "url": "https://www.kcl.ac.uk/events/school-of-the-sacraments-at-guys-8",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
    "checked": "2026-12-01",
    "status": "verified",
    "auto": true
@@ -7829,6 +6984,31 @@
    "auto": true
   },
   {
+   "id": "lse-public-trigger-points",
+   "cat": "events",
+   "title": "Trigger points: inequality and political polarisation in contemporary society",
+   "org": "LSE public events",
+   "area": "Malaysia Auditorium, Centre Building",
+   "ll": [
+    51.5144,
+    -0.1165
+   ],
+   "start": "2026-12-08T18:30",
+   "end": "2026-12-08T20:00",
+   "tags": [
+    "culture",
+    "law",
+    "research"
+   ],
+   "desc": "LSE public event, open to everyone. In-person and online public event (Malaysia Auditorium, Centre Building).",
+   "url": "https://www.lse.ac.uk/international-inequalities/events/public-events/trigger-points",
+   "source": "LSE public events",
+   "sourceKey": "lse-public",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "lse-public-unnatural-history-extinction",
    "cat": "events",
    "title": "Extinction and human behaviour: past, present and future",
@@ -7930,6 +7110,59 @@
    ],
    "desc": "Run by Baking Society. Venue: Covent Garden. Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/london-xmas-market-crawl-2026",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "lse-public-lse-christmas-concert-2026",
+   "cat": "events",
+   "title": "LSE Christmas Concert 2026",
+   "org": "LSE public events",
+   "area": "St Clement Danes Church, Strand",
+   "ll": [
+    51.5144,
+    -0.1165
+   ],
+   "start": "2026-12-08T19:00",
+   "end": "2026-12-08T21:00",
+   "tags": [
+    "culture",
+    "music",
+    "research"
+   ],
+   "desc": "LSE public event, open to everyone. St Clement Danes Church, Strand.",
+   "url": "https://www.lse.ac.uk/events/arts-and-music/lse-christmas-concert-2026",
+   "source": "LSE public events",
+   "sourceKey": "lse-public",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-205428",
+   "cat": "sport",
+   "title": "Dance Society: Absolute beginners classes Series 2 - Commercial",
+   "org": "Dance Society",
+   "area": "Chadwick G07",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-08T20:00",
+   "end": "2026-12-08T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by Dance Society. Venue: Chadwick G07. Beginner Friendly · Under 18 Friendly. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/give-it-go/dance-society-absolute-beginners-classes-series-2-commercial-1",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -8212,6 +7445,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-205440",
+   "cat": "sport",
+   "title": "Project Active Bloomsbury Run",
+   "org": "Students' Union UCL",
+   "area": "1st Floor Bloomsbury Theatre",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-09T15:00",
+   "end": "2026-12-09T16:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: 1st Floor Bloomsbury Theatre. Beginner Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-bloomsbury-run-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-205848",
    "cat": "events",
    "title": "🎨Winter Bauble Decorating - Lowkey❄️",
@@ -8461,7 +7723,7 @@
    "cat": "careers",
    "title": "Verition Fund Management Meet & Greet",
    "org": "Women in Finance Society",
-   "area": "UCL Bloomsbury",
+   "area": "Bentham House LG26",
    "ll": [
     51.5246,
     -0.134
@@ -8476,8 +7738,36 @@
     "community",
     "finance"
    ],
-   "desc": "Run by Women in Finance Society. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
+   "desc": "Run by Women in Finance Society. Venue: Bentham House LG26. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/verition-fund-management-meet-greet",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206337",
+   "cat": "events",
+   "title": "Chai and Chat!",
+   "org": "Indo-Pak Development Society",
+   "area": "IOE C3.14",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-09T18:00",
+   "end": "2026-12-09T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Indo-Pak Development Society. Venue: IOE C3.14. Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/chai-and-chat",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -8537,6 +7827,30 @@
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/giving-voice-christmas-dinner",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "lse-public-future-of-money-bitcoin-gold",
+   "cat": "events",
+   "title": "Is Bitcoin the way to a better money? Is gold?",
+   "org": "LSE public events",
+   "area": "PAN.G01, Pankhurst House",
+   "ll": [
+    51.5144,
+    -0.1165
+   ],
+   "start": "2026-12-09T18:30",
+   "end": "2026-12-09T20:00",
+   "tags": [
+    "culture",
+    "research"
+   ],
+   "desc": "LSE public event, open to everyone. In-person public event (PAN.G01, Pankhurst House).",
+   "url": "https://www.lse.ac.uk/hayek/events/future-of-money-bitcoin-gold",
+   "source": "LSE public events",
+   "sourceKey": "lse-public",
    "checked": "2026-12-01",
    "status": "verified",
    "auto": true
@@ -8900,6 +8214,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206339",
+   "cat": "events",
+   "title": "Discover London - Trip to the Covent Garden Christmas Market",
+   "org": "Students' Union UCL",
+   "area": "Print Room Café",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-10T16:00",
+   "end": "2026-12-10T18:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Print Room Café. Beginner Friendly · Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/discover-london-trip-to-covent-garden-christmas-market",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206230",
    "cat": "events",
    "title": "Festive Candle Making Workshop - Commuters",
@@ -9114,6 +8456,34 @@
    "tags": [],
    "desc": "Run by Sports Business Society. Venue: A1/3 Physics Building.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/interview-and-qa-with-nick-de-marco-kc-leading-sports-and-ffp-barrister-at",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206340",
+   "cat": "events",
+   "title": "Café Lates presents Christmas Carols",
+   "org": "Music Society",
+   "area": "Print Room Café",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-10T18:00",
+   "end": "2026-12-10T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "music"
+   ],
+   "desc": "Run by Music Society. Venue: Print Room Café. Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/cafe-lates-presents-christmas-carols",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -9371,7 +8741,7 @@
    "auto": true
   },
   {
-   "id": "ucl-su-206092",
+   "id": "ucl-su-206341",
    "cat": "careers",
    "title": "Get into Teaching Summit",
    "org": "Education Society",
@@ -9390,8 +8760,63 @@
     "community",
     "culture"
    ],
-   "desc": "Run by Education Society. Venue: Marshgate 530. Beginner Friendly · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/get-into-teaching-summit",
+   "desc": "Run by Education Society. Venue: Marshgate 530. Beginner Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/get-into-teaching-summit-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206344",
+   "cat": "events",
+   "title": "Disabled Students Tea & Coffee Morning (UCL East)",
+   "org": "Disabled Students' Network",
+   "area": "UCL East",
+   "ll": [
+    51.5378,
+    -0.0107
+   ],
+   "price": 0,
+   "start": "2026-12-11T11:30",
+   "end": "2026-12-11T13:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "food"
+   ],
+   "desc": "Run by Disabled Students' Network. Venue: One Pool Street - Teaching Space 3 Room 212.",
+   "url": "https://studentsunionucl.org/whats-on/representation/disabled-students-tea-coffee-morning-ucl-east",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206334",
+   "cat": "sport",
+   "title": "Project Active Ice Skating",
+   "org": "Students' Union UCL",
+   "area": "Somerset House",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 13.5,
+   "start": "2026-12-11T12:00",
+   "end": "2026-12-11T12:45",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Somerset House. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-ice-skating-2",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -9572,7 +8997,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 23.0,
    "start": "2026-12-11T18:00",
    "end": "2026-12-11T23:59",
    "unis": [
@@ -9822,6 +9247,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206134",
+   "cat": "events",
+   "title": "🎶 The Lightning Thief: The Percy Jackson Musical⚡️",
+   "org": "Musical Theatre Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 8.0,
+   "start": "2026-12-12T00:00",
+   "end": "2026-12-13T23:59",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "music"
+   ],
+   "desc": "Run by Musical Theatre Society. Venue: Institute of Education, Jeffery Hall 103. Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/lightning-thief-percy-jackson-musical",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-205366",
    "cat": "events",
    "title": "Trip to Birmingham (Discover the UK) - Saturday 12th December",
@@ -9860,7 +9314,7 @@
     -0.134
    ],
    "online": true,
-   "price": 0,
+   "price": 5.0,
    "start": "2026-12-12T09:00",
    "end": "2026-12-12T17:00",
    "unis": [
@@ -9923,6 +9377,34 @@
    ],
    "desc": "Run by TFL Society. Venue: Didcot Railway Centre, Station Rd, Didcot OX11 7NJ.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/didcot-railway-centre-steam-into-christmas-visit-2026",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206338",
+   "cat": "events",
+   "title": "Christmas Wreath Making/ Weaving event - Robin Hood Garden",
+   "org": "Nature and Conservation Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-12T13:00",
+   "end": "2026-12-12T15:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Nature and Conservation Society. Venue: Robin Hood Garden, Spring lane, Hackney, E5 9HQ. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/christmas-wreath-making-weaving-event-robin-hood-garden",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -10022,7 +9504,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 10.0,
    "start": "2026-12-12T18:00",
    "end": "2026-12-12T23:00",
    "unis": [
@@ -10051,7 +9533,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 10.0,
    "start": "2026-12-12T18:00",
    "end": "2026-12-12T20:00",
    "unis": [
@@ -10183,6 +9665,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-204178",
+   "cat": "sport",
+   "title": "Project Active Mat Pilates (UCL East)",
+   "org": "Students' Union UCL",
+   "area": "UCL East",
+   "ll": [
+    51.5378,
+    -0.0107
+   ],
+   "price": 3.5,
+   "start": "2026-12-13T11:00",
+   "end": "2026-12-13T12:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Room 106, One Pool Street , 1 Pool Street, London, E20 2AF. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-mat-pilates-ucl-east-4",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206279",
    "cat": "events",
    "title": "K-Pop Society's Winter Showcase Day 2",
@@ -10192,7 +9702,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 10.0,
    "start": "2026-12-13T18:00",
    "end": "2026-12-13T20:00",
    "unis": [
@@ -10230,6 +9740,34 @@
    ],
    "desc": "Run by Salsa Society. Venue: Jeremy Bentham Room (JBR), Wilkins Building.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/salsa-society-winter-ball",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-205952",
+   "cat": "sport",
+   "title": "Social 3x3 Wheelchair Basketball Tournament",
+   "org": "Students' Union UCL",
+   "area": "Somers town Community Sport Centre",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.0,
+   "start": "2026-12-14T17:00",
+   "end": "2026-12-14T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Somers town Community Sport Centre.",
+   "url": "https://studentsunionucl.org/whats-on/sport/social-3x3-wheelchair-basketball-tournament",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
@@ -10323,7 +9861,7 @@
    "id": "ucl-su-203132",
    "cat": "events",
    "title": "Jazz @ Institute Bar",
-   "org": "Students' Union UCL",
+   "org": "Jazz Society",
    "area": "The Institute Bar",
    "ll": [
     51.5246,
@@ -10340,7 +9878,7 @@
     "music",
     "nightlife"
    ],
-   "desc": "Run by Students' Union UCL. Venue: The Institute Bar.",
+   "desc": "Run by Jazz Society. Venue: The Institute Bar.",
    "url": "https://studentsunionucl.org/whats-on/bars/jazz-institute-bar-4",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -10473,7 +10011,7 @@
     51.5246,
     -0.134
    ],
-   "price": 0,
+   "price": 3.0,
    "start": "2026-12-15T17:00",
    "end": "2026-12-15T18:30",
    "unis": [
@@ -11121,6 +10659,34 @@
    ],
    "desc": "Run by Singapore Society. Venue: IOE 631.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/christmas-dinner-2026",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206345",
+   "cat": "events",
+   "title": "Fundraiser for Afghan Female Student Outreach (AFSO)",
+   "org": "Gender and Feminism Society",
+   "area": "B06 Drayton House",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-17T19:00",
+   "end": "2026-12-17T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "volunteer"
+   ],
+   "desc": "Run by Gender and Feminism Society. Venue: B06 Drayton House. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/fundraiser-for-afghan-female-student-outreach-afso",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-01",
