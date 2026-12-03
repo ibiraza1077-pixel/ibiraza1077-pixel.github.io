@@ -1,8 +1,8 @@
 {
- "run": "2026-12-02T13:07",
+ "run": "2026-12-03T04:55",
  "counts": {
-  "ok": 31,
-  "changed": 3,
+  "ok": 30,
+  "changed": 4,
   "unreachable": 11,
   "manual": 0
  },
@@ -43,11 +43,15 @@
    "ageDays": 0
   },
   {
-   "result": "ok",
+   "result": "changed",
+   "missing": [
+    "£1\\.75"
+   ],
+   "error": null,
    "id": "food-kingsfood",
    "title": "75p porridge and £1.75 jacket potatoes",
    "url": "https://self-service.kcl.ac.uk/article/KA-01965/en-us",
-   "ageDays": 0
+   "ageDays": 1
   },
   {
    "result": "ok",
@@ -139,7 +143,7 @@
    "id": "car-ucl-bfe",
    "title": "Banking, Finance & Economics Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 57
+   "ageDays": 58
   },
   {
    "result": "unreachable",
@@ -147,7 +151,7 @@
    "id": "car-ucl-bf",
    "title": "Banking & Finance Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 57
+   "ageDays": 58
   },
   {
    "result": "unreachable",
@@ -155,7 +159,7 @@
    "id": "car-ucl-cons",
    "title": "Management Consultancy Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 57
+   "ageDays": 58
   },
   {
    "result": "unreachable",
@@ -163,7 +167,7 @@
    "id": "car-ucl-tech",
    "title": "Tech, Data & AI Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 57
+   "ageDays": 58
   },
   {
    "result": "unreachable",
@@ -171,7 +175,7 @@
    "id": "car-ucl-life",
    "title": "Life & Health Sciences Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 57
+   "ageDays": 58
   },
   {
    "result": "unreachable",
@@ -179,7 +183,7 @@
    "id": "car-ucl-eng",
    "title": "Engineering & The Built Environment Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 36
+   "ageDays": 37
   },
   {
    "result": "unreachable",
@@ -187,7 +191,7 @@
    "id": "car-ucl-law",
    "title": "Law Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 36
+   "ageDays": 37
   },
   {
    "result": "ok",
@@ -240,7 +244,7 @@
    "id": "fund-kcl",
    "title": "King's hardship funds reopen 14 October",
    "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/student-funding/hardship-funds",
-   "ageDays": 50
+   "ageDays": 51
   },
   {
    "result": "unreachable",
@@ -248,7 +252,7 @@
    "id": "fund-ucl",
    "title": "UCL Financial Assistance Fund",
    "url": "https://www.ucl.ac.uk/study/student-finances/funding/financial-assistance-fund",
-   "ageDays": 36
+   "ageDays": 37
   },
   {
    "result": "ok",
@@ -298,7 +302,7 @@
    "id": "deal-bm",
    "title": "British Museum: free, 5 minutes from campus",
    "url": "https://www.britishmuseum.org/visit",
-   "ageDays": 36
+   "ageDays": 37
   },
   {
    "result": "changed",
@@ -310,7 +314,7 @@
    "id": "sport-uclgym",
    "title": "UCL student gym: £229 for 12 months",
    "url": "https://studentsunionucl.org/articles/teamucl-gym-welcome-offer-2026",
-   "ageDays": 27
+   "ageDays": 28
   },
   {
    "result": "changed",
@@ -321,7 +325,7 @@
    "id": "sport-lsegym",
    "title": "LSESU Gym: £6 day pass or £32 a month",
    "url": "https://www.lsesu.com/sport/gym/studentmembership/",
-   "ageDays": 52
+   "ageDays": 53
   },
   {
    "result": "ok",
@@ -336,7 +340,7 @@
    "id": "home-ich",
    "title": "Intercollegiate Halls in Bloomsbury",
    "url": "https://www.london.ac.uk/about/services/halls",
-   "ageDays": 36
+   "ageDays": 37
   },
   {
    "result": "unreachable",
@@ -344,7 +348,7 @@
    "id": "home-uclhalls",
    "title": "UCL halls and nominated halls",
    "url": "https://www.ucl.ac.uk/study/accommodation/halls",
-   "ageDays": 36
+   "ageDays": 37
   }
  ]
 }
