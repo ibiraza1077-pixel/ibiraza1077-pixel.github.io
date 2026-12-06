@@ -1,9 +1,9 @@
 {
- "run": "2026-12-06T14:21",
+ "run": "2026-12-06T22:22",
  "counts": {
-  "ok": 29,
+  "ok": 30,
   "changed": 4,
-  "unreachable": 12,
+  "unreachable": 11,
   "manual": 0
  },
  "results": [
@@ -68,12 +68,11 @@
    "ageDays": 0
   },
   {
-   "result": "unreachable",
-   "error": "HTTP 403 at https://blogs.lse.ac.uk/studentsatlse/2024/11/14/the-best-lunch-spots-on-and-around-lse-campus/",
+   "result": "ok",
    "id": "food-wrights",
    "title": "Sandwiches and plates, about £2.50–£8",
    "url": "https://blogs.lse.ac.uk/studentsatlse/2024/11/14/the-best-lunch-spots-on-and-around-lse-campus/",
-   "ageDays": 1
+   "ageDays": 0
   },
   {
    "result": "ok",
