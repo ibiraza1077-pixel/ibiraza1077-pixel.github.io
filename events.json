@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:57",
+ "generated": "2026-12-13T19:52",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 139,
-   "fetched": "2026-12-13T05:57"
+   "count": 142,
+   "fetched": "2026-12-13T19:52"
   },
   {
    "key": "lse-su",
@@ -16,7 +16,7 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-13T05:57"
+   "fetched": "2026-12-13T19:52"
   },
   {
    "key": "kcl",
@@ -24,7 +24,7 @@
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
    "count": 14,
-   "fetched": "2026-12-13T05:57"
+   "fetched": "2026-12-13T19:52"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 7,
-   "fetched": "2026-12-13T05:57"
+   "fetched": "2026-12-13T19:52"
   }
  ],
  "events": [
@@ -144,117 +144,6 @@
    "auto": true
   },
   {
-   "id": "ucl-su-203437",
-   "cat": "sport",
-   "title": "Project Active Vinyasa Yoga",
-   "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2026-12-13T10:00",
-   "end": "2026-12-13T11:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-vinyasa-yoga-32",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-13",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-204178",
-   "cat": "sport",
-   "title": "Project Active Mat Pilates (UCL East)",
-   "org": "Students' Union UCL",
-   "area": "UCL East",
-   "ll": [
-    51.5378,
-    -0.0107
-   ],
-   "price": 3.5,
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T12:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Room 106, One Pool Street , 1 Pool Street, London, E20 2AF. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-mat-pilates-ucl-east-4",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-13",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-205802",
-   "cat": "sport",
-   "title": "Muay Thai Sunday Sparring",
-   "org": "Muay Thai Club",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T13:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "fitness"
-   ],
-   "desc": "Run by Muay Thai Club.",
-   "url": "https://studentsunionucl.org/whats-on/sport/muay-thai-sunday-sparring-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-13",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206554",
-   "cat": "events",
-   "title": "Final RPG day of the Year!",
-   "org": "Sci-Fi and Fantasy Society",
-   "area": "Print Room Café",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2026-12-13T12:00",
-   "end": "2026-12-13T17:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community"
-   ],
-   "desc": "Run by Sci-Fi and Fantasy Society. Venue: Print Room Café. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/final-rpg-day-of-year",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-13",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "ucl-su-206279",
    "cat": "events",
    "title": "K-Pop Society's Winter Showcase Day 2",
@@ -275,6 +164,34 @@
    ],
    "desc": "Run by K-POP Society. Venue: Capital City College King's Cross Centre. Beginner Friendly · Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/k-pop-societys-winter-showcase-day-2",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206325",
+   "cat": "sport",
+   "title": "Swimming Club Christmas Dinner",
+   "org": "Swimming Club",
+   "area": "The Harrison Pub, WC1H 8JF",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 15.0,
+   "start": "2026-12-13T18:30",
+   "end": "2026-12-13T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "fitness",
+    "food"
+   ],
+   "desc": "Run by Swimming Club. Venue: The Harrison Pub, WC1H 8JF.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/swimming-club-christmas-dinner",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-13",
@@ -1545,6 +1462,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206567",
+   "cat": "sport",
+   "title": "Crossbody Salsa Beginners to Improvers [Bridging Class]",
+   "org": "Salsa Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-15T18:00",
+   "end": "2026-12-15T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Salsa Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/crossbody-salsa-beginners-to-improvers-bridging-class-1",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206227",
    "cat": "events",
    "title": "UCLES End of Term Christmas Dinner",
@@ -1764,6 +1709,34 @@
    ],
    "desc": "Run by Economics and Finance Society.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/ucl-efs-econsoc-christmas-boat-party",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206568",
+   "cat": "sport",
+   "title": "Crossbody Salsa Improvers to Intermediates [Bridging Class]",
+   "org": "Salsa Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-15T19:30",
+   "end": "2026-12-15T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Salsa Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/crossbody-salsa-improvers-to-intermediates-bridging-class-1",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-13",
@@ -2708,6 +2681,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206569",
+   "cat": "sport",
+   "title": "Cuban Salsa Beginners to Improvers [Bridging Class]",
+   "org": "Salsa Society",
+   "area": "Anatomy Building - Gavin De Beer LT g04",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-16T18:00",
+   "end": "2026-12-16T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Salsa Society. Venue: Anatomy Building - Gavin De Beer LT g04.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/cuban-salsa-beginners-to-improvers-bridging-class-1",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206563",
    "cat": "events",
    "title": "End of Term Social at Mamuśka!",
@@ -2845,6 +2846,34 @@
    ],
    "desc": "Run by Musical Theatre Society. Venue: Jeremy Bentham Room. Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/spotlight-disneys-camp-rock-musical",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206570",
+   "cat": "sport",
+   "title": "Cuban Salsa Improvers to Intermediates [Bridging Class]",
+   "org": "Salsa Society",
+   "area": "Anatomy Building - Gavin De Beer LT g04",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-16T19:30",
+   "end": "2026-12-16T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Salsa Society. Venue: Anatomy Building - Gavin De Beer LT g04.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/cuban-salsa-improvers-to-intermediates-bridging-class-1",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-13",
@@ -3107,34 +3136,6 @@
    "auto": true
   },
   {
-   "id": "ucl-su-205799",
-   "cat": "sport",
-   "title": "Muay Thai Sparring Drills - Beginners Only",
-   "org": "Muay Thai Club",
-   "area": "Multipurpose Room, TeamUCL Gym",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.0,
-   "start": "2026-12-17T17:00",
-   "end": "2026-12-17T18:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "fitness"
-   ],
-   "desc": "Run by Muay Thai Club. Venue: Multipurpose Room, TeamUCL Gym. Beginner Friendly.",
-   "url": "https://studentsunionucl.org/whats-on/sport/muay-thai-sparring-drills-beginners-only-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-13",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "ucl-su-206500",
    "cat": "events",
    "title": "A Festive Celebration: Hosted by Infrastructure Investment and Finance cohort",
@@ -3318,6 +3319,62 @@
    "tags": [],
    "desc": "Run by Surgical Society. Venue: Institute of Education (IOE). Alcohol Free.",
    "url": "https://studentsunionucl.org/whats-on/give-it-go/syndactyly-hands-on-surgical-workshop",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206094",
+   "cat": "events",
+   "title": "Life Drawing with Lily Holder",
+   "org": "Art Society",
+   "area": "Chadwick G08",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-17T18:00",
+   "end": "2026-12-17T20:31",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Art Society. Venue: Chadwick G08. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/life-drawing-with-lily-holder-5",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206571",
+   "cat": "sport",
+   "title": "Bachata Beginners to Improvers [Bridging Class]",
+   "org": "Salsa Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-17T18:00",
+   "end": "2026-12-17T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Salsa Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/bachata-beginners-to-improvers-bridging-class-1",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-13",
@@ -3512,6 +3569,34 @@
    ],
    "desc": "Run by Era Journal. Venue: Dream Bags Jaguar Shoes.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/era-journal-issue23-launch-party",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-13",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206572",
+   "cat": "sport",
+   "title": "Bachata Improvers to Intermediates [Bridging Class]",
+   "org": "Salsa Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2026-12-17T19:30",
+   "end": "2026-12-17T21:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Salsa Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/bachata-improvers-to-intermediates-bridging-class-1",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-13",
