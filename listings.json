@@ -1332,7 +1332,7 @@
    "url": "https://www.16-25railcard.co.uk/",
    "source": "16–25 Railcard",
    "checked": "2026-12-14",
-   "status": "verified",
+   "status": "check",
    "verify": [
     {
      "find": [
@@ -1341,7 +1341,8 @@
      ]
     }
    ],
-   "autoChecked": true
+   "autoChecked": true,
+   "flag": "The official page has changed since this was checked. Confirm the details there."
   },
   {
    "id": "deal-nt",
