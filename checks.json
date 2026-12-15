@@ -1,9 +1,9 @@
 {
- "run": "2026-12-14T22:27",
+ "run": "2026-12-15T12:00",
  "counts": {
-  "ok": 28,
+  "ok": 29,
   "changed": 5,
-  "unreachable": 12,
+  "unreachable": 11,
   "manual": 0
  },
  "results": [
@@ -51,7 +51,7 @@
    "id": "food-kingsfood",
    "title": "75p porridge and £1.75 jacket potatoes",
    "url": "https://self-service.kcl.ac.uk/article/KA-01965/en-us",
-   "ageDays": 12
+   "ageDays": 13
   },
   {
    "result": "ok",
@@ -68,8 +68,7 @@
    "ageDays": 0
   },
   {
-   "result": "unreachable",
-   "error": "HTTP 405 at https://blogs.lse.ac.uk/studentsatlse/2024/11/14/the-best-lunch-spots-on-and-around-lse-campus/",
+   "result": "ok",
    "id": "food-wrights",
    "title": "Sandwiches and plates, about £2.50–£8",
    "url": "https://blogs.lse.ac.uk/studentsatlse/2024/11/14/the-best-lunch-spots-on-and-around-lse-campus/",
@@ -144,7 +143,7 @@
    "id": "car-ucl-bfe",
    "title": "Banking, Finance & Economics Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 69
+   "ageDays": 70
   },
   {
    "result": "unreachable",
@@ -152,7 +151,7 @@
    "id": "car-ucl-bf",
    "title": "Banking & Finance Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 69
+   "ageDays": 70
   },
   {
    "result": "unreachable",
@@ -160,7 +159,7 @@
    "id": "car-ucl-cons",
    "title": "Management Consultancy Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 69
+   "ageDays": 70
   },
   {
    "result": "unreachable",
@@ -168,7 +167,7 @@
    "id": "car-ucl-tech",
    "title": "Tech, Data & AI Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 69
+   "ageDays": 70
   },
   {
    "result": "unreachable",
@@ -176,7 +175,7 @@
    "id": "car-ucl-life",
    "title": "Life & Health Sciences Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 69
+   "ageDays": 70
   },
   {
    "result": "unreachable",
@@ -184,7 +183,7 @@
    "id": "car-ucl-eng",
    "title": "Engineering & The Built Environment Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 48
+   "ageDays": 49
   },
   {
    "result": "unreachable",
@@ -192,7 +191,7 @@
    "id": "car-ucl-law",
    "title": "Law Fair",
    "url": "https://www.ucl.ac.uk/study/careers/ucl-careers/resources-and-services/come-event/careers-fairs",
-   "ageDays": 48
+   "ageDays": 49
   },
   {
    "result": "ok",
@@ -245,7 +244,7 @@
    "id": "fund-kcl",
    "title": "King's hardship funds reopen 14 October",
    "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/student-funding/hardship-funds",
-   "ageDays": 62
+   "ageDays": 63
   },
   {
    "result": "unreachable",
@@ -253,7 +252,7 @@
    "id": "fund-ucl",
    "title": "UCL Financial Assistance Fund",
    "url": "https://www.ucl.ac.uk/study/student-finances/funding/financial-assistance-fund",
-   "ageDays": 48
+   "ageDays": 49
   },
   {
    "result": "ok",
@@ -279,7 +278,7 @@
    "id": "deal-railcard",
    "title": "1/3 off train fares with a 16–25 Railcard",
    "url": "https://www.16-25railcard.co.uk/",
-   "ageDays": 0
+   "ageDays": 1
   },
   {
    "result": "ok",
@@ -308,7 +307,7 @@
    "id": "deal-bm",
    "title": "British Museum: free, 5 minutes from campus",
    "url": "https://www.britishmuseum.org/visit",
-   "ageDays": 48
+   "ageDays": 49
   },
   {
    "result": "changed",
@@ -320,7 +319,7 @@
    "id": "sport-uclgym",
    "title": "UCL student gym: £229 for 12 months",
    "url": "https://studentsunionucl.org/articles/teamucl-gym-welcome-offer-2026",
-   "ageDays": 39
+   "ageDays": 40
   },
   {
    "result": "changed",
@@ -331,7 +330,7 @@
    "id": "sport-lsegym",
    "title": "LSESU Gym: £6 day pass or £32 a month",
    "url": "https://www.lsesu.com/sport/gym/studentmembership/",
-   "ageDays": 64
+   "ageDays": 65
   },
   {
    "result": "ok",
@@ -346,7 +345,7 @@
    "id": "home-ich",
    "title": "Intercollegiate Halls in Bloomsbury",
    "url": "https://www.london.ac.uk/about/services/halls",
-   "ageDays": 48
+   "ageDays": 49
   },
   {
    "result": "unreachable",
@@ -354,7 +353,7 @@
    "id": "home-uclhalls",
    "title": "UCL halls and nominated halls",
    "url": "https://www.ucl.ac.uk/study/accommodation/halls",
-   "ageDays": 48
+   "ageDays": 49
   }
  ]
 }
