@@ -1,9 +1,9 @@
 {
- "run": "2026-12-16T07:27",
+ "run": "2026-12-16T15:56",
  "counts": {
-  "ok": 28,
+  "ok": 29,
   "changed": 5,
-  "unreachable": 12,
+  "unreachable": 11,
   "manual": 0
  },
  "results": [
@@ -262,8 +262,7 @@
    "ageDays": 0
   },
   {
-   "result": "unreachable",
-   "error": "TimeoutError at https://www.kcl.ac.uk/study/student-experience/living-expenses/student-oyster-photocard",
+   "result": "ok",
    "id": "deal-oyster",
    "title": "30% off Travelcards with an 18+ Student Oyster",
    "url": "https://www.kcl.ac.uk/study/student-experience/living-expenses/student-oyster-photocard",
