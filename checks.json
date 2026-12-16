@@ -1,9 +1,9 @@
 {
- "run": "2026-12-16T01:07",
+ "run": "2026-12-16T07:27",
  "counts": {
   "ok": 28,
-  "changed": 6,
-  "unreachable": 11,
+  "changed": 5,
+  "unreachable": 12,
   "manual": 0
  },
  "results": [
@@ -68,15 +68,11 @@
    "ageDays": 0
   },
   {
-   "result": "changed",
-   "missing": [
-    "£2\\.50-£8"
-   ],
-   "error": null,
+   "result": "ok",
    "id": "food-wrights",
    "title": "Sandwiches and plates, about £2.50–£8",
    "url": "https://blogs.lse.ac.uk/studentsatlse/2024/11/14/the-best-lunch-spots-on-and-around-lse-campus/",
-   "ageDays": 1
+   "ageDays": 0
   },
   {
    "result": "ok",
@@ -266,7 +262,8 @@
    "ageDays": 0
   },
   {
-   "result": "ok",
+   "result": "unreachable",
+   "error": "TimeoutError at https://www.kcl.ac.uk/study/student-experience/living-expenses/student-oyster-photocard",
    "id": "deal-oyster",
    "title": "30% off Travelcards with an 18+ Student Oyster",
    "url": "https://www.kcl.ac.uk/study/student-experience/living-expenses/student-oyster-photocard",
