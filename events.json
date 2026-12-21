@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:54",
+ "generated": "2026-12-21T22:37",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 58,
-   "fetched": "2026-12-21T12:54"
+   "count": 72,
+   "fetched": "2026-12-21T22:37"
   },
   {
    "key": "lse-su",
@@ -16,7 +16,7 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-21T12:54"
+   "fetched": "2026-12-21T22:37"
   },
   {
    "key": "kcl",
@@ -24,7 +24,7 @@
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
    "count": 21,
-   "fetched": "2026-12-21T12:54"
+   "fetched": "2026-12-21T22:37"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-21T12:54"
+   "fetched": "2026-12-21T22:37"
   }
  ],
  "events": [
@@ -250,6 +250,38 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206539",
+   "cat": "sport",
+   "title": "Project Active Postgraduate Dance Fit",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-11T18:00",
+   "end": "2027-01-11T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room (1st Floor, Bloomsbury Theatre Building). Beginner Friendly · Postgrads only. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-postgraduate-dance-fit-16",
+   "yrs": [
+    4
+   ],
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206648",
    "cat": "events",
    "title": "Bible Study Session",
@@ -266,7 +298,7 @@
     "ucl"
    ],
    "tags": [],
-   "desc": "Run by Gospel Society. Venue: (1-19) Torrington Place Room B09. Also on 1 more date in the next few weeks.",
+   "desc": "Run by Gospel Society. Venue: (1-19) Torrington Place Room B09. Also on 2 more dates in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/bible-study-session-7",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -349,6 +381,66 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Haldane Room. Beginner Friendly · Alcohol Free.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/global-board-games-night-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206643",
+   "cat": "events",
+   "title": "Candle Making Workshop for Postgrads",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 4.0,
+   "start": "2027-01-12T12:30",
+   "end": "2027-01-12T14:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Beginner Friendly · Alcohol Free · Under 18 Friendly · Postgrads only. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/candle-making-workshop-for-postgrads-1",
+   "yrs": [
+    4
+   ],
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206544",
+   "cat": "sport",
+   "title": "Project Active Barre",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-12T13:00",
+   "end": "2027-01-12T14:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room, Level 1, Bloomsbury Theatre Building. Beginner Friendly. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-barre-186",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-21",
@@ -480,7 +572,7 @@
    "cat": "events",
    "title": "artsUnlocked Acting (Taster)",
    "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
+   "area": "Yellow Room, North Cloisters",
    "ll": [
     51.5246,
     -0.134
@@ -495,7 +587,7 @@
     "community",
     "culture"
    ],
-   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Beginner Friendly · Alcohol Free · Commuters.",
+   "desc": "Run by Students' Union UCL. Venue: Yellow Room, North Cloisters. Beginner Friendly · Alcohol Free · Commuters.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-acting-taster-0",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -612,6 +704,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206547",
+   "cat": "sport",
+   "title": "Project Active Sculpt Pilates",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-13T10:00",
+   "end": "2027-01-13T11:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-sculpt-pilates-5",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "kcl-praying-the-holy-rosary-at-guys",
    "cat": "events",
    "title": "Praying the Holy Rosary at Guy's",
@@ -686,6 +807,62 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Level 2 Project Space Marshgate. Beginner Friendly · Under 18 Friendly. Also on 1 more date in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/volunteering/make-difference-with-your-research-skills-community-research-initiative-pop-5",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206695",
+   "cat": "events",
+   "title": "artsUnlocked Lunchtime Sing x Some Voices",
+   "org": "Students' Union UCL",
+   "area": "\"G17, Yellow Room, North Cloisters\"",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 2.0,
+   "start": "2027-01-13T13:00",
+   "end": "2027-01-13T14:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "food"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: \"G17, Yellow Room, North Cloisters\". Beginner Friendly · Alcohol Free · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-lunchtime-sing-x-some-voices",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206701",
+   "cat": "events",
+   "title": "Postcards to my Future Self with artsUnlocked",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-13T13:00",
+   "end": "2027-01-13T16:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: North Cloisters, Main Building, Gower Street. Beginner Friendly · Alcohol Free · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/postcards-to-my-future-self-with-artsunlocked",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-21",
@@ -803,6 +980,63 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206697",
+   "cat": "sport",
+   "title": "Project Active Women Only Yin Yoga",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-13T17:00",
+   "end": "2027-01-13T18:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-women-only-yin-yoga",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206702",
+   "cat": "events",
+   "title": "artsUnlocked Theatre Trip : Wicked",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 25.0,
+   "start": "2027-01-13T17:00",
+   "end": "2027-01-13T22:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Beginner Friendly · Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-theatre-trip-wicked",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206186",
    "cat": "careers",
    "title": "Technical Workshop 3",
@@ -851,6 +1085,34 @@
    "url": "https://www.lse.ac.uk/contemporary-turkish-studies/upcoming-events/researching-the-middle-east-in-the-british-and-ottoman-archives-approaches-and-challenges",
    "source": "LSE public events",
    "sourceKey": "lse-public",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206688",
+   "cat": "events",
+   "title": "artsUnlocked Just Vibes Hip-hop (Taster)",
+   "org": "Students' Union UCL",
+   "area": "\"G17, Yellow Room, North Cloisters\"",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 2.0,
+   "start": "2027-01-13T18:30",
+   "end": "2027-01-13T19:45",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: \"G17, Yellow Room, North Cloisters\". Beginner Friendly · Alcohol Free · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-just-vibes-hip-hop-taster",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
    "checked": "2026-12-21",
    "status": "verified",
    "auto": true
@@ -930,6 +1192,94 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Scala.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/teamucl-sports-night-scala-welcome-back-13-january",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206596",
+   "cat": "sport",
+   "title": "Project Active Postgraduate Mat Pilates",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-14T08:00",
+   "end": "2027-01-14T09:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly · Postgrads only.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-postgraduate-mat-pilates-12",
+   "yrs": [
+    4
+   ],
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206704",
+   "cat": "events",
+   "title": "Spill the Tea: A January Welcome Social",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-14T11:00",
+   "end": "2027-01-14T12:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/spill-tea-january-welcome-social",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206600",
+   "cat": "sport",
+   "title": "Project Active Women Only Barre",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-14T12:00",
+   "end": "2027-01-14T13:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room (1st Floor, Bloomsbury Theatre Building). Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-women-only-barre-23",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-21",
@@ -1035,6 +1385,34 @@
    "url": "https://www.kcl.ac.uk/events/catholic-mass-at-the-strand",
    "source": "King's College London events",
    "sourceKey": "kcl",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206692",
+   "cat": "events",
+   "title": "artsUnlocked Painting (Taster)",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 2.0,
+   "start": "2027-01-14T16:00",
+   "end": "2027-01-14T16:45",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Beginner Friendly · Alcohol Free · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-painting-taster-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
    "checked": "2026-12-21",
    "status": "verified",
    "auto": true
@@ -1170,6 +1548,35 @@
    "yrs": [
     4
    ],
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-21",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206607",
+   "cat": "sport",
+   "title": "Project Active Dance Fit",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-dance-fit-120",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-21",
