@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:37",
+ "generated": "2026-12-22T20:51",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 74,
-   "fetched": "2026-12-22T12:37"
+   "count": 83,
+   "fetched": "2026-12-22T20:51"
   },
   {
    "key": "lse-su",
@@ -16,15 +16,15 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-22T12:37"
+   "fetched": "2026-12-22T20:51"
   },
   {
    "key": "kcl",
    "name": "King's College London events",
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
-   "count": 23,
-   "fetched": "2026-12-22T12:37"
+   "count": 25,
+   "fetched": "2026-12-22T20:51"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-22T12:37"
+   "fetched": "2026-12-22T20:51"
   }
  ],
  "events": [
@@ -194,7 +194,7 @@
    "auto": true
   },
   {
-   "id": "ucl-su-206710",
+   "id": "ucl-su-206714",
    "cat": "events",
    "title": "Welcome Breakfast",
    "org": "Students' Union UCL",
@@ -213,8 +213,8 @@
     "community",
     "food"
    ],
-   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Under 18 Friendly. Also on 3 more dates in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/welcome-breakfast-10",
+   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Under 18 Friendly. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/welcome-breakfast-13",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-22",
@@ -243,6 +243,33 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Meditation Room - Basement 2 - Student Centre. Beginner Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/monday-meditation-27",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206723",
+   "cat": "events",
+   "title": "Drop In Crafts: Relax and Create",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-11T12:00",
+   "end": "2027-01-11T14:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: North Cloisters, Main Building, Gower Street. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/drop-in-crafts-relax-and-create",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-22",
@@ -761,6 +788,33 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206725",
+   "cat": "events",
+   "title": "Vision Board - Cut, Stick and Create your 2027",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-13T12:00",
+   "end": "2027-01-13T14:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Haldane Room, UCL Wilkins Building, Gower Street. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/vision-board-cut-stick-and-create-your-2027",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "kcl-praying-the-holy-rosary-at-guys",
    "cat": "events",
    "title": "Praying the Holy Rosary at Guy's",
@@ -844,7 +898,7 @@
   {
    "id": "ucl-su-206695",
    "cat": "events",
-   "title": "artsUnlocked Lunchtime Sing x Some Voices",
+   "title": "artsUnlocked Lunchtime Sing x Some Voices (Taster)",
    "org": "Students' Union UCL",
    "area": "\"G17, Yellow Room, North Cloisters\"",
    "ll": [
@@ -863,7 +917,7 @@
     "food"
    ],
    "desc": "Run by Students' Union UCL. Venue: \"G17, Yellow Room, North Cloisters\". Beginner Friendly · Alcohol Free · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-lunchtime-sing-x-some-voices",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-lunchtime-sing-x-some-voices-taster",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-22",
@@ -1128,8 +1182,8 @@
     -0.134
    ],
    "price": 2.0,
-   "start": "2027-01-13T18:30",
-   "end": "2027-01-13T19:45",
+   "start": "2027-01-13T18:15",
+   "end": "2027-01-13T19:30",
    "unis": [
     "ucl"
    ],
@@ -1252,6 +1306,34 @@
    "yrs": [
     4
    ],
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206721",
+   "cat": "events",
+   "title": "Meet your Student Union Fair",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-14T10:00",
+   "end": "2027-01-14T16:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "volunteer"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: North Cloisters, Main Building, Gower Street. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/meet-your-student-union-fair",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-22",
@@ -1816,8 +1898,8 @@
     -0.0107
    ],
    "price": 5.0,
-   "start": "2027-01-16T00:00",
-   "end": "2027-01-17T23:59",
+   "start": "2027-01-16T09:00",
+   "end": "2027-01-16T18:30",
    "unis": [
     "ucl"
    ],
@@ -1991,6 +2073,34 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: IOE Bedford Way- 828. Beginner Friendly.",
    "url": "https://studentsunionucl.org/whats-on/representation/welfare-community-zone-discusses-disabled-student-support-and-ai",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206716",
+   "cat": "events",
+   "title": "artsUnlocked Drawing",
+   "org": "Students' Union UCL",
+   "area": "Room 206, Lewis' Building",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-18T18:00",
+   "end": "2027-01-18T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Room 206, Lewis' Building. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-drawing-0",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-22",
@@ -2185,6 +2295,62 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206717",
+   "cat": "events",
+   "title": "artsUnlocked Acting",
+   "org": "Students' Union UCL",
+   "area": "Bloomsbury Theatre Rehearsal Room",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-19T18:00",
+   "end": "2027-01-19T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Bloomsbury Theatre Rehearsal Room. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-acting-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206719",
+   "cat": "events",
+   "title": "artsUnlocked Painting (UCL East)",
+   "org": "Students' Union UCL",
+   "area": "UCL East",
+   "ll": [
+    51.5378,
+    -0.0107
+   ],
+   "price": 3.5,
+   "start": "2027-01-19T18:00",
+   "end": "2027-01-19T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Community Classroom, Marshgate building. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-painting-ucl-east",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "lse-public-ai-democracy",
    "cat": "events",
    "title": "EVENT POSTPONED: AI and democracy",
@@ -2292,6 +2458,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206720",
+   "cat": "events",
+   "title": "artsUnlocked Lunchtime Sing x Somes Voices",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-20T13:30",
+   "end": "2027-01-20T14:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "food"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room (1st Floor, Bloomsbury Theatre Building). Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-lunchtime-sing-x-somes-voices",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-205748",
    "cat": "events",
    "title": "Romanian Language Classes – Beginners",
@@ -2340,6 +2535,34 @@
    ],
    "desc": "Run by Geographical Society. Venue: Blue Room, Main Quad, Gower St, London WC1E 6AE. Alcohol Free.",
    "url": "https://studentsunionucl.org/whats-on/jobs-skills/into-consulting-knowing-industry",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206722",
+   "cat": "events",
+   "title": "artsUnlocked Just Vibes Hip-hop",
+   "org": "Students' Union UCL",
+   "area": "Bloomsbury Theatre Rehearsal Room",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-20T18:15",
+   "end": "2027-01-20T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Bloomsbury Theatre Rehearsal Room. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-just-vibes-hip-hop-0",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-22",
@@ -2670,6 +2893,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206724",
+   "cat": "events",
+   "title": "artsUnlocked Painting",
+   "org": "Students' Union UCL",
+   "area": "Room 206, Lewis' Building",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T19:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Room 206, Lewis' Building. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-painting-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206252",
    "cat": "events",
    "title": "Slime-making Social: Biochemistry Society",
@@ -2941,34 +3192,6 @@
    "auto": true
   },
   {
-   "id": "ucl-su-206716",
-   "cat": "events",
-   "title": "artsUnlocked Drawing",
-   "org": "Students' Union UCL",
-   "area": "Room 206, Lewis' Building",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2027-01-25T18:00",
-   "end": "2027-01-25T19:30",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Room 206, Lewis' Building. Beginner Friendly · Alcohol Free · Under 18 Friendly · Commuters.",
-   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-drawing-0",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-22",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "kcl-morning-prayer-christian-tradition-at-waterloo",
    "cat": "events",
    "title": "Morning Prayer in the Christian Tradition at Waterloo",
@@ -3015,6 +3238,89 @@
    ],
    "desc": "Meet other members of the King's community and enjoy a (free!) lunch.",
    "url": "https://www.kcl.ac.uk/events/international-lunch-at-waterloo-1",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-deans-office-book-club-at-waterloo",
+   "cat": "events",
+   "title": "Dean's Office Book Club at Waterloo",
+   "org": "Dean's Office",
+   "area": "Waterloo campus",
+   "ll": [
+    51.5053,
+    -0.1134
+   ],
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T14:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Read & discuss 'When We Were Orphans' by Kazuo Ishiguro.",
+   "url": "https://www.kcl.ac.uk/events/deans-office-book-club-at-waterloo",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206707",
+   "cat": "sport",
+   "title": "Social Sport Activator Training",
+   "org": "Students' Union UCL",
+   "area": "Mandela Studio, Bloomsbury Fitness",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-26T17:00",
+   "end": "2027-01-26T18:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness",
+    "volunteer"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Mandela Studio, Bloomsbury Fitness.",
+   "url": "https://studentsunionucl.org/whats-on/sport/social-sport-activator-training-2",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-22",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-choral-evensong-at-the-strand-1",
+   "cat": "events",
+   "title": "Choral Evensong at the Strand",
+   "org": "Dean's Office",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-01-26T17:30",
+   "end": "2027-01-26T18:30",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "music"
+   ],
+   "desc": "A service of words and music on Tuesdays in term time with the Choir of King's College London.",
+   "url": "https://www.kcl.ac.uk/events/choral-evensong-at-the-strand-1",
    "source": "King's College London events",
    "sourceKey": "kcl",
    "checked": "2026-12-22",
