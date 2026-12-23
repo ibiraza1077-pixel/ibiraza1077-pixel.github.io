@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:14",
+ "generated": "2026-12-23T20:40",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 92,
-   "fetched": "2026-12-23T12:14"
+   "count": 97,
+   "fetched": "2026-12-23T20:40"
   },
   {
    "key": "lse-su",
@@ -16,15 +16,15 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-23T12:14"
+   "fetched": "2026-12-23T20:40"
   },
   {
    "key": "kcl",
    "name": "King's College London events",
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
-   "count": 25,
-   "fetched": "2026-12-23T12:14"
+   "count": 27,
+   "fetched": "2026-12-23T20:40"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-23T12:14"
+   "fetched": "2026-12-23T20:40"
   }
  ],
  "events": [
@@ -222,6 +222,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206735",
+   "cat": "sport",
+   "title": "Project Active Dynamic Pilates",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-11T09:00",
+   "end": "2027-01-11T10:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-dynamic-pilates-16",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206633",
    "cat": "events",
    "title": "Monday Meditation",
@@ -333,7 +362,32 @@
    "auto": true
   },
   {
-   "id": "ucl-su-206539",
+   "id": "ucl-su-206648",
+   "cat": "events",
+   "title": "Bible Study Session",
+   "org": "Gospel Society",
+   "area": "(1-19) Torrington Place Room B09",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-11T18:00",
+   "end": "2027-01-11T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [],
+   "desc": "Run by Gospel Society. Venue: (1-19) Torrington Place Room B09. Also on 2 more dates in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/bible-study-session-7",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206737",
    "cat": "sport",
    "title": "Project Active Postgraduate Dance Fit",
    "org": "Students' Union UCL",
@@ -353,36 +407,8 @@
     "culture",
     "fitness"
    ],
-   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room (1st Floor, Bloomsbury Theatre Building). Beginner Friendly · Postgrads only. Also on 1 more date in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-postgraduate-dance-fit-16",
-   "yrs": [
-    4
-   ],
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-23",
-   "status": "verified",
-   "auto": true
-  },
-  {
-   "id": "ucl-su-206648",
-   "cat": "events",
-   "title": "Bible Study Session",
-   "org": "Gospel Society",
-   "area": "(1-19) Torrington Place Room B09",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 0,
-   "start": "2027-01-11T18:00",
-   "end": "2027-01-11T20:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [],
-   "desc": "Run by Gospel Society. Venue: (1-19) Torrington Place Room B09. Also on 2 more dates in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/clubs-societies/bible-study-session-7",
+   "desc": "Run by Students' Union UCL. Venue: Rehearsal Room (1st Floor, Bloomsbury Theatre Building). Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-postgraduate-dance-fit-18",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-23",
@@ -916,7 +942,7 @@
    "tags": [
     "community"
    ],
-   "desc": "An opportunity to pray the Holy Rosary every Wednesday in term time in the Guy's Chapel. Also on 1 more date in the next few weeks.",
+   "desc": "An opportunity to pray the Holy Rosary every Wednesday in term time in the Guy's Chapel. Also on 2 more dates in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/praying-the-holy-rosary-at-guys",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -942,7 +968,7 @@
    "tags": [
     "community"
    ],
-   "desc": "A Catholic priest is available to hear Confessions before the celebration of Holy Mass. Also on 1 more date in the next few weeks.",
+   "desc": "A Catholic priest is available to hear Confessions before the celebration of Holy Mass. Also on 2 more dates in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/sacrament-of-confession-at-guys",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -1053,7 +1079,7 @@
    "tags": [
     "community"
    ],
-   "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 1 more date in the next few weeks.",
+   "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 2 more dates in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/catholic-mass-at-guys",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -1136,7 +1162,7 @@
    "tags": [
     "music"
    ],
-   "desc": "Run by Gospel Society. Venue: Bloomsbury Building Rehersal Room 1. Also on 1 more date in the next few weeks.",
+   "desc": "Run by Gospel Society. Venue: Bloomsbury Building Rehersal Room 1. Also on 2 more dates in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/choir-and-band-rehersal-8",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -1805,35 +1831,6 @@
    "auto": true
   },
   {
-   "id": "ucl-su-206607",
-   "cat": "sport",
-   "title": "Project Active Dance Fit",
-   "org": "Students' Union UCL",
-   "area": "UCL Bloomsbury",
-   "ll": [
-    51.5246,
-    -0.134
-   ],
-   "price": 3.5,
-   "start": "2027-01-14T18:00",
-   "end": "2027-01-14T19:00",
-   "unis": [
-    "ucl"
-   ],
-   "tags": [
-    "community",
-    "culture",
-    "fitness"
-   ],
-   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building. Beginner Friendly. Also on 1 more date in the next few weeks.",
-   "url": "https://studentsunionucl.org/whats-on/sport/project-active-dance-fit-120",
-   "source": "Students' Union UCL",
-   "sourceKey": "ucl-su",
-   "checked": "2026-12-23",
-   "status": "verified",
-   "auto": true
-  },
-  {
    "id": "ucl-su-206618",
    "cat": "sport",
    "title": "Muay Thai Sparring Drills - Session 2 (6pm - 7pm)",
@@ -1883,6 +1880,34 @@
    ],
    "desc": "Run by Indian Music Society. Venue: IOE C3.11. Beginner Friendly.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/january-welcome-taster-session",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206736",
+   "cat": "sport",
+   "title": "Project Active Dance Fit",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 3.5,
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Conference Room, Level 2, Bloomsbury Theatre Building.",
+   "url": "https://studentsunionucl.org/whats-on/sport/project-active-dance-fit-123",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-23",
@@ -3553,6 +3578,36 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206734",
+   "cat": "events",
+   "title": "HEAVY MACHINERY DRAG SHOW (w/ Leeds DragSoc)",
+   "org": "Drag Society",
+   "area": "Mullys Basement Bar",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 4.0,
+   "start": "2027-01-26T19:30",
+   "end": "2027-01-26T22:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "music",
+    "nightlife"
+   ],
+   "desc": "Run by Drag Society. Venue: Mullys Basement Bar.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/heavy-machinery-drag-show-w-leeds-dragsoc",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206673",
    "cat": "sport",
    "title": "UCL Squash Tournament",
@@ -3573,6 +3628,142 @@
    ],
    "desc": "Run by Squash Club. Venue: Coolhurst club.",
    "url": "https://studentsunionucl.org/whats-on/sport/ucl-squash-tournament",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206331",
+   "cat": "events",
+   "title": "Inclusive Leadership Workshop for Student Leaders",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-27T13:00",
+   "end": "2027-01-27T15:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "tech"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Room 1.02 Malet Place Engineering Building. Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/representation/inclusive-leadership-workshop-for-student-leaders-3",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-ecumenical-service-at-the-strand",
+   "cat": "events",
+   "title": "Ecumenical Service at the Strand - Week of Prayer for Christian Unity",
+   "org": "Dean's Office",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-01-27T13:10",
+   "end": "2027-01-27T14:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "food",
+    "music"
+   ],
+   "desc": "A lunchtime service in the College Chapel with music by the Choir of King's College London.",
+   "url": "https://www.kcl.ac.uk/events/ecumenical-service-at-the-strand",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206645",
+   "cat": "events",
+   "title": "Beat the January Blues- Slime Making",
+   "org": "Geographical Society",
+   "area": "118 Tottenham Court Road Room 4",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-27T15:00",
+   "end": "2027-01-27T16:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "Run by Geographical Society. Venue: 118 Tottenham Court Road Room 4. Beginner Friendly · Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/beat-january-blues-slime-making-0",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-fresh-thinking-in-feminism-today-a-panel",
+   "cat": "careers",
+   "title": "Fresh Thinking in Feminism Today: A Panel",
+   "org": "Global Cultures Institute",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-01-27T17:30",
+   "end": "2027-01-27T19:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "desc": "Contemporary feminism’s engagements with critical thinking is thriving. These short monographs from the Cambridge University Press series Elements in Feminism and Contemporary Critical Theory are perfectly suited for feminist interventions.",
+   "url": "https://www.kcl.ac.uk/events/fresh-thinking-in-feminism-today-a-panel",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-23",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206149",
+   "cat": "events",
+   "title": "Connect and Create: A T-Shirt Crafternoon with Dost Centre for Young Refugees",
+   "org": "Students' Union UCL",
+   "area": "UCL East",
+   "ll": [
+    51.5378,
+    -0.0107
+   ],
+   "price": 0,
+   "start": "2027-01-27T18:00",
+   "end": "2027-01-27T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "volunteer"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: 301 One Pool Street. Alcohol Free.",
+   "url": "https://studentsunionucl.org/whats-on/volunteering/connect-and-create-t-shirt-crafternoon-with-dost-centre-for-young-refugees",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-23",
