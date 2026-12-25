@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:07",
+ "generated": "2026-12-25T20:32",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 103,
-   "fetched": "2026-12-25T12:07"
+   "count": 104,
+   "fetched": "2026-12-25T20:32"
   },
   {
    "key": "lse-su",
@@ -16,7 +16,7 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-25T12:07"
+   "fetched": "2026-12-25T20:32"
   },
   {
    "key": "kcl",
@@ -24,7 +24,7 @@
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
    "count": 29,
-   "fetched": "2026-12-25T12:07"
+   "fetched": "2026-12-25T20:32"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-25T12:07"
+   "fetched": "2026-12-25T20:32"
   }
  ],
  "events": [
@@ -3216,7 +3216,7 @@
     "community",
     "food"
    ],
-   "desc": "An opportunity to enjoy cake & coffee in the Guy's Chaplaincy.",
+   "desc": "An opportunity to enjoy cake & coffee in the Guy's Chaplaincy. Also on 1 more date in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/sweet-friday-at-guys",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -3244,7 +3244,7 @@
     "community",
     "culture"
    ],
-   "desc": "Read & discuss 'When We Were Orphans' by Kazuo Ishiguro.",
+   "desc": "Read & discuss 'When We Were Orphans' by Kazuo Ishiguro. Also on 1 more date in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/deans-office-book-club-online",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -3270,7 +3270,7 @@
    "tags": [
     "community"
    ],
-   "desc": "An opportunity to enjoy Afternoon Tea in the Strand Chaplaincy.",
+   "desc": "An opportunity to enjoy Afternoon Tea in the Strand Chaplaincy. Also on 1 more date in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/afternoon-tea-at-the-strand",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -3980,6 +3980,35 @@
    ],
    "desc": "Run by Shakespeare Company. Venue: Bloomsbury Theatre.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/macbeth",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-25",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206691",
+   "cat": "events",
+   "title": "SOP Society Charity Boat Gala",
+   "org": "School of Pharmacy Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 25.0,
+   "start": "2027-01-29T18:00",
+   "end": "2027-01-29T22:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "music",
+    "nightlife",
+    "volunteer"
+   ],
+   "desc": "Run by School of Pharmacy Society.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/sop-society-charity-boat-gala",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-25",
