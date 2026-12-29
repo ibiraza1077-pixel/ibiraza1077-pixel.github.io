@@ -1,9 +1,9 @@
 {
- "run": "2026-12-29T00:11",
+ "run": "2026-12-29T13:33",
  "counts": {
-  "ok": 28,
-  "changed": 6,
-  "unreachable": 11,
+  "ok": 27,
+  "changed": 5,
+  "unreachable": 13,
   "manual": 0
  },
  "results": [
@@ -240,11 +240,8 @@
    "ageDays": 0
   },
   {
-   "result": "changed",
-   "missing": [
-    "re-open for applications on 14"
-   ],
-   "error": null,
+   "result": "unreachable",
+   "error": "TimeoutError at https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/student-funding/hardship-funds",
    "id": "fund-kcl",
    "title": "King's hardship funds reopen 14 October",
    "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/student-funding/hardship-funds",
@@ -266,7 +263,8 @@
    "ageDays": 0
   },
   {
-   "result": "ok",
+   "result": "unreachable",
+   "error": "TimeoutError at https://www.kcl.ac.uk/study/student-experience/living-expenses/student-oyster-photocard",
    "id": "deal-oyster",
    "title": "30% off Travelcards with an 18+ Student Oyster",
    "url": "https://www.kcl.ac.uk/study/student-experience/living-expenses/student-oyster-photocard",
