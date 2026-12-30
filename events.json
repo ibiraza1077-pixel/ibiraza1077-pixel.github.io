@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:46",
+ "generated": "2026-12-30T21:22",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 119,
-   "fetched": "2026-12-30T12:46"
+   "count": 123,
+   "fetched": "2026-12-30T21:22"
   },
   {
    "key": "lse-su",
@@ -16,15 +16,15 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-30T12:46"
+   "fetched": "2026-12-30T21:22"
   },
   {
    "key": "kcl",
    "name": "King's College London events",
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
-   "count": 30,
-   "fetched": "2026-12-30T12:46"
+   "count": 31,
+   "fetched": "2026-12-30T21:22"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-30T12:46"
+   "fetched": "2026-12-30T21:22"
   }
  ],
  "events": [
@@ -1165,7 +1165,7 @@
    "tags": [
     "community"
    ],
-   "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 2 more dates in the next few weeks.",
+   "desc": "Holy Mass celebrated every Wednesday in term time in the Guy's Chapel. Also on 3 more dates in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/catholic-mass-at-guys",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -1248,7 +1248,7 @@
    "tags": [
     "music"
    ],
-   "desc": "Run by Gospel Society. Venue: Bloomsbury Building Rehersal Room 1. Also on 2 more dates in the next few weeks.",
+   "desc": "Run by Gospel Society. Venue: Bloomsbury Building Rehersal Room 1. Also on 3 more dates in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/clubs-societies/choir-and-band-rehersal-8",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -3396,6 +3396,36 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206753",
+   "cat": "events",
+   "title": "Community Nights: Year of the Goat",
+   "org": "International Students' Network",
+   "area": "Mullys Basement Bar",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-21T19:30",
+   "end": "2027-01-21T22:30",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "music",
+    "nightlife"
+   ],
+   "desc": "Run by International Students' Network. Venue: Mullys Basement Bar.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/community-nights-year-of-goat",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-30",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "kcl-sweet-friday-at-guys",
    "cat": "events",
    "title": "Sweet Friday! at Guy's - January 'Welcome to King's!'",
@@ -4455,6 +4485,118 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Across Bloomsbury and East campus. Beginner Friendly · Alcohol Free · Under 18 Friendly.",
    "url": "https://studentsunionucl.org/whats-on/give-it-go/how-do-i-get-paid-for-doing-good",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-30",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206332",
+   "cat": "events",
+   "title": "Building a Community Workshop for Student Leaders",
+   "org": "Students' Union UCL",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-02-03T13:00",
+   "end": "2027-02-03T15:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "tech"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Room 1.02 Malet Place Engineering Building. Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/representation/building-community-workshop-for-student-leaders-3",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-30",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-college-eucharist-at-the-strand-1",
+   "cat": "events",
+   "title": "College Eucharist at the Strand - LGBT+ History Month",
+   "org": "Dean's Office",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-02-03T13:10",
+   "end": "2027-02-03T14:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "food",
+    "music"
+   ],
+   "desc": "A lunchtime service in the College Chapel with music by the Choir of King's College London.",
+   "url": "https://www.kcl.ac.uk/events/college-eucharist-at-the-strand-1",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-30",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206526",
+   "cat": "sport",
+   "title": "🎾 TeamUCL x Padel Club Social Tournament",
+   "org": "Students' Union UCL",
+   "area": "Stratford Padel Club",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-02-03T14:00",
+   "end": "2027-02-03T17:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "fitness"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Stratford Padel Club.",
+   "url": "https://studentsunionucl.org/whats-on/sport/teamucl-x-padel-club-social-tournament",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-30",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206711",
+   "cat": "events",
+   "title": "artsUnlocked Introduction to Zine Making with Grrrl Zine Fair",
+   "org": "Students' Union UCL",
+   "area": "Room 206, Lewis' Building",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 10.0,
+   "start": "2027-02-03T18:00",
+   "end": "2027-02-03T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Students' Union UCL. Venue: Room 206, Lewis' Building. Beginner Friendly · Alcohol Free · Commuters.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/artsunlocked-introduction-to-zine-making-with-grrrl-zine-fair",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-30",
