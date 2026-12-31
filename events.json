@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:00",
+ "generated": "2026-12-31T21:23",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 124,
-   "fetched": "2026-12-31T13:00"
+   "count": 126,
+   "fetched": "2026-12-31T21:23"
   },
   {
    "key": "lse-su",
@@ -16,15 +16,15 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2026-12-31T13:00"
+   "fetched": "2026-12-31T21:23"
   },
   {
    "key": "kcl",
    "name": "King's College London events",
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
-   "count": 31,
-   "fetched": "2026-12-31T13:00"
+   "count": 33,
+   "fetched": "2026-12-31T21:23"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2026-12-31T13:00"
+   "fetched": "2026-12-31T21:23"
   }
  ],
  "events": [
@@ -1686,7 +1686,7 @@
    "tags": [
     "community"
    ],
-   "desc": "Holy Mass celebrated on Thursdays in term time in the College Chapel on the Strand. Also on 2 more dates in the next few weeks.",
+   "desc": "Holy Mass celebrated on Thursdays in term time in the College Chapel on the Strand. Also on 3 more dates in the next few weeks.",
    "url": "https://www.kcl.ac.uk/events/catholic-mass-at-the-strand",
    "source": "King's College London events",
    "sourceKey": "kcl",
@@ -2158,7 +2158,7 @@
     "community",
     "culture"
    ],
-   "desc": "Run by Students' Union UCL. Beginner Friendly · Alcohol Free.",
+   "desc": "Run by Students' Union UCL. Beginner Friendly · Alcohol Free. Also on 1 more date in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/active-bystander-workshop-online-ug-3",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -3277,7 +3277,7 @@
     "community",
     "fitness"
    ],
-   "desc": "Run by Students' Union UCL. Venue: Somers Town Community Sports Centre. Beginner Friendly.",
+   "desc": "Run by Students' Union UCL. Venue: Somers Town Community Sports Centre. Beginner Friendly. Also on 1 more date in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/sport/project-active-pay-and-play-tennis-19",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -4625,6 +4625,118 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: Scala.",
    "url": "https://studentsunionucl.org/whats-on/events-activities/teamucl-sports-night-scala-3-february",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-31",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-littoral-history-the-functions-and-effectiveness-of-yorkshir",
+   "cat": "events",
+   "title": "Beyond the Deck: Shore Suits and Subcultural Identity in Hull’s Fishing Community",
+   "org": "Faculty of Social Science & Public Policy",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-02-04T17:15",
+   "end": "2027-02-04T18:30",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "law"
+   ],
+   "desc": "This paper draws on oral histories, material analysis, and interdisciplinary approaches to examine how shore suits functioned as markers of identity, status, and belonging, reaching beyond Hull.",
+   "url": "https://www.kcl.ac.uk/events/littoral-history-the-functions-and-effectiveness-of-yorkshire-coast-havens-harbours-and-refuges-copy-1",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-31",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-36th-annual-runciman-lecture-orthodox-vespers-with-the-choir",
+   "cat": "events",
+   "title": "36th Annual Runciman Lecture: Orthodox Vespers with the Choir",
+   "org": "Dean's Office",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-02-04T17:15",
+   "end": "2027-02-04T18:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community",
+    "music",
+    "research"
+   ],
+   "desc": "A service preceding the 36th Annual Runciman Lecture in the College Chapel.",
+   "url": "https://www.kcl.ac.uk/events/36th-annual-runciman-lecture-orthodox-vespers-with-the-choir",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
+   "checked": "2026-12-31",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-205590",
+   "cat": "events",
+   "title": "DragSoc Makeup Workshop by MISTY STORM ⚡",
+   "org": "Drag Society",
+   "area": "Foster Court 243",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-02-04T18:00",
+   "end": "2027-02-04T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Drag Society. Venue: Foster Court 243. Beginner Friendly · Under 18 Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/dragsoc-makeup-workshop-by-misty-storm",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2026-12-31",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206742",
+   "cat": "events",
+   "title": "Indian Instrumental Session",
+   "org": "Indian Music Society",
+   "area": "IOE C3.11",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-02-04T18:00",
+   "end": "2027-02-04T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "music"
+   ],
+   "desc": "Run by Indian Music Society. Venue: IOE C3.11. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/events-activities/indian-instrumental-session",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2026-12-31",
