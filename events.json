@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:35",
+ "generated": "2027-01-01T21:41",
  "windowDays": 35,
  "sources": [
   {
@@ -7,8 +7,8 @@
    "name": "Students' Union UCL",
    "url": "https://studentsunionucl.org/whats-on",
    "ok": true,
-   "count": 126,
-   "fetched": "2027-01-01T13:35"
+   "count": 131,
+   "fetched": "2027-01-01T21:41"
   },
   {
    "key": "lse-su",
@@ -16,15 +16,15 @@
    "url": "https://www.lsesu.com/events/whats-on/",
    "ok": true,
    "count": 0,
-   "fetched": "2027-01-01T13:35"
+   "fetched": "2027-01-01T21:41"
   },
   {
    "key": "kcl",
    "name": "King's College London events",
    "url": "https://www.kcl.ac.uk/events/events-calendar",
    "ok": true,
-   "count": 33,
-   "fetched": "2027-01-01T13:35"
+   "count": 34,
+   "fetched": "2027-01-01T21:41"
   },
   {
    "key": "lse-public",
@@ -32,7 +32,7 @@
    "url": "https://www.lse.ac.uk/events",
    "ok": true,
    "count": 12,
-   "fetched": "2027-01-01T13:35"
+   "fetched": "2027-01-01T21:41"
   }
  ],
  "events": [
@@ -1972,6 +1972,34 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206756",
+   "cat": "events",
+   "title": "Drama Society Re-Freshers Pub Crawl",
+   "org": "Drama Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Drama Society. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/drama-society-re-freshers-pub-crawl",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2027-01-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "kcl-air-and-space-careers-night-2027",
    "cat": "careers",
    "title": "Air and Space Careers Night 2027",
@@ -2493,6 +2521,34 @@
    ],
    "desc": "Run by Dodgeball Club. Venue: St Marylebone CE School. Beginner Friendly · Alcohol Free · Commuters.",
    "url": "https://studentsunionucl.org/whats-on/sport/competitive-dodgeball-club-taster-session-5",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2027-01-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206755",
+   "cat": "events",
+   "title": "Drama Games Social",
+   "org": "Drama Society",
+   "area": "UCL Bloomsbury",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-18T18:00",
+   "end": "2027-01-18T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "desc": "Run by Drama Society. Venue: IOE - Bedford Way (20) - 421 - Nunn Hall. Beginner Friendly. Also on 1 more date in the next few weeks.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/drama-games-social-11",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2027-01-01",
@@ -3369,6 +3425,33 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206757",
+   "cat": "events",
+   "title": "Drama Society Workshop: Bidding for the Bloomsbury Main Stage",
+   "org": "Drama Society",
+   "area": "IOE A5.04",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "desc": "Run by Drama Society. Venue: IOE A5.04.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/drama-society-workshop-bidding-for-bloomsbury-main-stage",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2027-01-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206252",
    "cat": "events",
    "title": "Slime-making Social: Biochemistry Society",
@@ -3526,7 +3609,7 @@
     "community",
     "fitness"
    ],
-   "desc": "Run by Students' Union UCL. Venue: In2Sports - Indoor Sports Centre. Beginner Friendly.",
+   "desc": "Run by Students' Union UCL. Venue: In2Sports - Indoor Sports Centre. Beginner Friendly. Also on 1 more date in the next few weeks.",
    "url": "https://studentsunionucl.org/whats-on/sport/project-active-pay-and-play-badminton-som-12",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
@@ -4187,6 +4270,35 @@
    "auto": true
   },
   {
+   "id": "ucl-su-206759",
+   "cat": "events",
+   "title": "Drama Society Indoor Picnic and Playread Social",
+   "org": "Drama Society",
+   "area": "Foster Court 243",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-01-28T17:00",
+   "end": "2027-01-28T19:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "community",
+    "culture",
+    "food"
+   ],
+   "desc": "Run by Drama Society. Venue: Foster Court 243. Beginner Friendly.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/drama-society-indoor-picnic-and-playread-social",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2027-01-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
    "id": "ucl-su-206705",
    "cat": "sport",
    "title": "TeamUCL First Aid Course",
@@ -4397,6 +4509,33 @@
    ],
    "desc": "Run by Students' Union UCL. Venue: South Wing G12 Council Room. Beginner Friendly.",
    "url": "https://studentsunionucl.org/whats-on/representation/union-executive-meeting-4",
+   "source": "Students' Union UCL",
+   "sourceKey": "ucl-su",
+   "checked": "2027-01-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "ucl-su-206760",
+   "cat": "events",
+   "title": "Drama Society Playwriting Workshop",
+   "org": "Drama Society",
+   "area": "IOE A5.04",
+   "ll": [
+    51.5246,
+    -0.134
+   ],
+   "price": 0,
+   "start": "2027-02-01T18:00",
+   "end": "2027-02-01T20:00",
+   "unis": [
+    "ucl"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "desc": "Run by Drama Society. Venue: IOE A5.04.",
+   "url": "https://studentsunionucl.org/whats-on/clubs-societies/drama-society-playwriting-workshop-0",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
    "checked": "2027-01-01",
@@ -4739,6 +4878,32 @@
    "url": "https://studentsunionucl.org/whats-on/events-activities/indian-instrumental-session",
    "source": "Students' Union UCL",
    "sourceKey": "ucl-su",
+   "checked": "2027-01-01",
+   "status": "verified",
+   "auto": true
+  },
+  {
+   "id": "kcl-afternoon-tea-at-the-strand-1",
+   "cat": "events",
+   "title": "Afternoon Tea at the Strand",
+   "org": "Dean's Office",
+   "area": "Strand campus",
+   "ll": [
+    51.5115,
+    -0.116
+   ],
+   "start": "2027-02-05T14:00",
+   "end": "2027-02-05T16:00",
+   "unis": [
+    "kcl"
+   ],
+   "tags": [
+    "community"
+   ],
+   "desc": "An opportunity to enjoy Afternoon Tea in the Strand Chaplaincy every Friday during term time.",
+   "url": "https://www.kcl.ac.uk/events/afternoon-tea-at-the-strand-1",
+   "source": "King's College London events",
+   "sourceKey": "kcl",
    "checked": "2027-01-01",
    "status": "verified",
    "auto": true
